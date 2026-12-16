@@ -62,6 +62,7 @@ figure{margin:0}
 /* pricing */
 #price{padding:56px 0 40px;border-top:1px solid var(--border)}
 #price h2{text-align:center;font-size:32px;color:var(--primary-strong);margin:0 0 24px}
+.card{align-self:start}
 .cards{display:grid;gap:18px}
 @media (min-width:760px){.cards{grid-template-columns:1fr 1fr}}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:26px}
@@ -80,6 +81,27 @@ figure{margin:0}
 .card.pro li::before{color:var(--gold)}
 .note{margin:22px auto 0;max-width:760px;text-align:center;background:var(--surface-alt);border-radius:16px;padding:14px 18px;color:var(--muted)}
 .note b{color:var(--text)}
+.tagline{color:var(--gold-text);margin:10px 0 0;font-size:17px}
+.offer{display:inline-block;margin-top:14px;background:var(--gold-soft);color:var(--gold-text);border:1px solid #EBDDB5;border-radius:999px;padding:6px 18px;text-decoration:none;font-weight:700}
+.plan.buy{background:var(--surface-alt);border-style:dashed}
+.plan.buy b{color:var(--text)}
+#price .sub{text-align:center;color:var(--muted);margin:-14px 0 24px}
+.for{margin:4px 0 0;color:var(--muted)}
+.table-wrap{margin:26px 0 0;overflow-x:auto}
+table{width:100%;border-collapse:separate;border-spacing:0 8px}
+@media (max-width:560px){th,td{padding:10px 8px;font-size:15px;line-height:1.45}}
+th{background:var(--primary-strong);color:#fff;font-weight:400;text-align:left;padding:12px 16px}
+th:first-child{border-radius:14px 0 0 14px}th:last-child{border-radius:0 14px 14px 0}
+td{background:var(--surface);padding:12px 16px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+td:first-child{border-left:1px solid var(--border);border-radius:14px 0 0 14px}
+td:last-child{border-right:1px solid var(--border);border-radius:0 14px 14px 0}
+td.now{color:var(--primary);font-weight:700}
+tr.life td{background:#FFFCF4;border-color:#EBDDB5}
+.star{color:var(--gold)}
+.fine{color:var(--muted);font-size:15px;margin:6px 0 0}
+.calm{margin:22px 0 0;background:var(--primary-soft);border-radius:16px;padding:16px 20px;color:var(--primary-strong)}
+.thanks{margin:14px 0 0;background:var(--primary-strong);color:#fff;border-radius:16px;padding:18px 22px}
+footer small{font-size:13px}
 footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
 
 /* fixed scroll button */
@@ -94,8 +116,10 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
 
 <header class="wrap">
   <div class="brand"><span>মুবীন</span><span class="ar">مُبِين</span></div>
+  <p class="tagline">আরবি ও কোরআন শেখার সঙ্গী — বিশ্বের সব বাঙালি মুসলমানের জন্য</p>
   <h1>ফ্রি আর প্রিমিয়ামে কী পাবেন</h1>
   <p class="lead">নিচের প্রতিটি অংশে অ্যাপের আসল স্ক্রিন। পাশে লেখা আছে ফ্রি প্ল্যানে কী আছে আর প্রিমিয়ামে কী যোগ হয়।</p>
+  <a class="offer" href="#price">প্রি-বুকে বিশেষ ছাড় — দাম দেখুন</a>
   <ul class="legend">
     <li><span class="badge b-free">ফ্রি</span></li>
     <li><span class="badge b-pro">প্রিমিয়াম</span></li>
@@ -109,9 +133,9 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
   <div class="text">
     <span class="badge b-free">ফ্রি</span>
     <h2>হোম ও নামাজের সময়</h2>
-    <p class="about">আপনার শহরের নামাজের সময়, হিজরি-বাংলা-ইংরেজি তারিখ, সাহরি-ইফতার আর আজকের একটি আরবি শব্দ।</p>
+    <p class="about">আপনার শহরের নামাজের সময়, হিজরি-বাংলা-ইংরেজি তারিখ, সাহরি-ইফতার আর প্রতিদিনের একটি আরবি শব্দ।</p>
     <div class="plans">
-      <div class="plan free"><b>ফ্রি প্ল্যানে</b>পুরোটা ফ্রি।</div>
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>নামাজের সময়সূচি ও আজান নোটিফিকেশন, হিজরি ক্যালেন্ডার ও ইসলামিক বিশেষ দিন, রমজানে সাহরি-ইফতারের সময়, নামাজ শিক্ষা (ধাপে ধাপে), প্রতিদিনের আরবি শব্দ।</div>
       <div class="plan pro"><b>প্রিমিয়ামে</b>একই, কোনো পার্থক্য নেই।</div>
     </div>
   </div>
@@ -127,7 +151,7 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
     <h2>কিবলা ও তাসবীহ</h2>
     <p class="about">কম্পাসে কিবলার দিক, আর চাপ দিয়ে গোনার তাসবীহ: ৩৩, ৩৪ বা ১০০ বার।</p>
     <div class="plans">
-      <div class="plan free"><b>ফ্রি প্ল্যানে</b>পুরোটা ফ্রি।</div>
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>তাসবীহ ও কিবলা কম্পাস, সঙ্গে সকাল-সন্ধ্যার আজকার, মাসনুন দোয়া সংকলন আর আল্লাহর ৯৯ নাম (অর্থসহ)।</div>
       <div class="plan pro"><b>প্রিমিয়ামে</b>একই, কোনো পার্থক্য নেই।</div>
     </div>
   </div>
@@ -143,7 +167,7 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
     <h2>কুরআন</h2>
     <p class="about">সূরার তালিকা আর মুসহাফের মতো পাতা, হাফস লিপিতে।</p>
     <div class="plans">
-      <div class="plan free"><b>ফ্রি প্ল্যানে</b>পুরো কুরআন ফ্রি।</div>
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>পুরো কুরআন তেলাওয়াত ফ্রি।</div>
       <div class="plan pro"><b>প্রিমিয়ামে</b>একই, কোনো পার্থক্য নেই।</div>
     </div>
   </div>
@@ -159,8 +183,8 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
     <h2>আরবি আলাপন কোর্স</h2>
     <p class="about">দুজনের কথোপকথনে সহজ আরবি। প্রতিটি পাঠে উচ্চারণ, বাংলা অর্থ আর হরকত চালু-বন্ধের সুবিধা।</p>
     <div class="plans">
-      <div class="plan free"><b>ফ্রি প্ল্যানে</b>প্রথম খণ্ডের পাঠ।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>পুরো ১০ খণ্ড, সঙ্গে ৪,০০০ প্রশ্নোত্তর।</div>
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>"প্রাথমিক কথোপকথন" বই।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>আরবি আলাপন পূর্ণ ১০ খণ্ড, মোট ৪,০০০ প্রশ্নোত্তর।</div>
     </div>
   </div>
   <div class="phones">
@@ -176,7 +200,7 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
     <p class="about">প্রতিটি পাঠের শব্দ কার্ডে। অর্থ মনে করে চাপ দিন, ভুল শব্দ আবার আসবে।</p>
     <div class="plans">
       <div class="plan free none"><b>ফ্রি প্ল্যানে</b>নেই।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>সব পাঠের ফ্ল্যাশকার্ড।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>ফ্ল্যাশকার্ড ও SRS রিভিশন — ভুলে যাওয়া শব্দ নিজে থেকে ফিরে আসবে।</div>
     </div>
   </div>
   <div class="phones">
@@ -186,12 +210,12 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
 
 <section class="feature">
   <div class="text">
-    <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
-    <h2>কুইজ</h2>
+    <span class="badge b-pro">প্রিমিয়াম</span>
+    <h2>কুইজ ও প্রশ্নোত্তর</h2>
     <p class="about">শব্দ বা পুরো বাক্য দিয়ে কুইজ, শেষে ফলাফল।</p>
     <div class="plans">
-      <div class="plan free"><b>ফ্রি প্ল্যানে</b>প্রথম খণ্ডের কুইজ।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>১০ খণ্ডের ৪,০০০ প্রশ্নোত্তর।</div>
+      <div class="plan free none"><b>ফ্রি প্ল্যানে</b>নেই।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>আরবি আলাপনের ১০ খণ্ডে মোট ৪,০০০ প্রশ্নোত্তর।</div>
     </div>
   </div>
   <div class="phones">
@@ -206,8 +230,8 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
     <h2>লাইব্রেরি</h2>
     <p class="about">বিষয় অনুযায়ী তাক, সূচিপত্র আর যেখানে থেমেছিলেন সেখান থেকে পড়া।</p>
     <div class="plans">
-      <div class="plan free"><b>ফ্রি প্ল্যানে</b>বাছাই করা কিছু বই।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>Reading Club-এর ১০০ বই আর আমাদের ২৮টি ইবুক।</div>
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>৪টি বই: আরবি বর্ণমালা, দৈনন্দিন দোয়া, ছোট সূরার অর্থ, প্রাথমিক কথোপকথন।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>Reading Club-এর ১০০টি বই, আমাদের রচিত ২৮টি প্রিমিয়াম ইবুক, আর ভবিষ্যতের সব নতুন বই। বইগুলো শুধু অ্যাপের ভেতরে পড়া যাবে, PDF দেওয়া হবে না।</div>
     </div>
   </div>
   <div class="phones">
@@ -222,8 +246,8 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
     <h2>বই পড়া</h2>
     <p class="about">আরবির নিচে বাংলা অর্থ, লেখার আকার আর পাতার রং নিজের মতো।</p>
     <div class="plans">
-      <div class="plan free"><b>ফ্রি প্ল্যানে</b>ইন্টারনেট থাকলে পড়া।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>অফলাইনেও পড়া।</div>
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>ফ্রি বইগুলো এভাবেই পড়া।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>অফলাইন পড়া, বিজ্ঞাপনমুক্ত, বুকমার্ক ও ক্লাউড সিঙ্ক।</div>
     </div>
   </div>
   <div class="phones">
@@ -238,7 +262,7 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
     <p class="about">ছোট ছোট গল্পে আরবি পড়া, প্রতিটি অনুচ্ছেদের বাংলা অর্থ, শেষে গল্পের কুইজ।</p>
     <div class="plans">
       <div class="plan free none"><b>ফ্রি প্ল্যানে</b>নেই।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>পুরো ১০ খণ্ড।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>গল্পে গল্পে আরবি শেখা, পূর্ণ ১০ খণ্ড।</div>
     </div>
   </div>
   <div class="phones">
@@ -253,8 +277,8 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
     <h2>অভিধান</h2>
     <p class="about">আরবি শব্দ লিখুন, হরকতসহ শব্দ আর বাংলা অর্থ দেখুন।</p>
     <div class="plans">
-      <div class="plan free"><b>ফ্রি প্ল্যানে</b>আরবি থেকে বাংলা।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>বাংলা থেকে আরবিও।</div>
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>আরবি থেকে বাংলা শব্দ।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>বাংলা থেকে আরবি শব্দ, রেফারেন্সসহ শব্দের বিস্তারিত, হরকত অন/অফ, শব্দের অডিও উচ্চারণ ও উদাহরণ বাক্য।</div>
     </div>
   </div>
   <div class="phones">
@@ -267,10 +291,11 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
   <div class="text">
     <span class="badge b-pro">প্রিমিয়াম</span>
     <h2>কোর্স ও পাঠ্যবই</h2>
-    <p class="about">শ্রেণি অনুযায়ী সাজানো পাঠ্যবই আর রেকর্ড করা কোর্স।</p>
+    <p class="about">শ্রেণি অনুযায়ী সাজানো পাঠ্যবই, বিষয়ভিত্তিক বই আর রেকর্ড করা কোর্স।</p>
     <div class="plans">
       <div class="plan free none"><b>ফ্রি প্ল্যানে</b>নেই।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>আলিয়া মাদ্রাসার পাঠ্যবই। রেকর্ড করা কোর্স আলাদা কিনতে হবে।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>আলিয়া মাদ্রাসার পাঠ্যবই (কওমি মাদ্রাসার পাঠ্যবই নয়), বিষয়ভিত্তিক বই আর নাহু-সরফ ব্যাকরণ পাঠ।</div>
+      <div class="plan buy"><b>আলাদা কিনতে হবে</b>রেকর্ড করা কোর্স প্রিমিয়ামের ভেতরে নয়, প্রতিটি কোর্স আলাদা কিনতে হবে।</div>
     </div>
   </div>
   <div class="phones">
@@ -285,7 +310,7 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
     <p class="about">কত পাঠ শেষ, টানা কত দিন শিখছেন, ভাষা আর রঙ বদলানো।</p>
     <div class="plans">
       <div class="plan free"><b>ফ্রি প্ল্যানে</b>নিজের অগ্রগতি আর সেটিংস।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>পরিবার প্ল্যান: পরিবারের সবাই একসাথে।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>পরিবার প্ল্যান — এক পারচেসে পরিবারের একাধিক সদস্য। সঙ্গে প্রিমিয়াম সাপোর্ট ও নতুন ফিচারে সবার আগে অ্যাক্সেস।</div>
     </div>
   </div>
   <div class="phones">
@@ -296,39 +321,68 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
 </main>
 
 <section id="price" class="wrap">
-  <h2>দাম</h2>
+  <h2>মূল্য তালিকা</h2>
+  <p class="sub">প্রি-বুক করলেই লঞ্চের আগের বিশেষ দাম — লঞ্চের পর রেগুলার দাম প্রযোজ্য।</p>
   <div class="cards">
     <div class="card">
       <h3>ফ্রি</h3>
-      <p class="price">৳০</p>
+      <p class="for">সবার জন্য উন্মুক্ত</p>
+      <p class="price">৳০ <small>| $0</small></p>
       <ul>
-        <li>কুরআন, নামাজের সময়, কিবলা, তাসবীহ</li>
-        <li>আরবি আলাপনের প্রথম খণ্ড ও কুইজ</li>
-        <li>বাছাই করা কিছু বই</li>
-        <li>আরবি থেকে বাংলা অভিধান</li>
+        <li>কোরআন তেলাওয়াত</li>
+        <li>নামাজের সময়সূচি ও আজান নোটিফিকেশন</li>
+        <li>তাসবীহ ও কিবলা কম্পাস</li>
+        <li>সকাল-সন্ধ্যার আজকার ও মাসনুন দোয়া</li>
+        <li>আল্লাহর ৯৯ নাম (অর্থসহ)</li>
+        <li>হিজরি ক্যালেন্ডার ও ইসলামিক বিশেষ দিন</li>
+        <li>রমজানে সাহরি-ইফতারের সময়</li>
+        <li>নামাজ শিক্ষা (ধাপে ধাপে)</li>
+        <li>আরবি থেকে বাংলা শব্দ, প্রতিদিনের আরবি শব্দ</li>
+        <li>৪টি বই: আরবি বর্ণমালা, দৈনন্দিন দোয়া, ছোট সূরার অর্থ, প্রাথমিক কথোপকথন</li>
       </ul>
     </div>
     <div class="card pro">
       <h3>প্রিমিয়াম <span class="tag">প্রি-বুক</span></h3>
+      <p class="for">ফ্রি প্ল্যানের সবকিছু, সঙ্গে:</p>
       <p class="price">৳১,৪৯৯ <small>/ বছর</small></p>
       <p class="was">রেগুলার দাম <s>৳২,৯৯৯ / বছর</s></p>
       <ul>
-        <li>আরবি আলাপন ১০ খণ্ড, ৪,০০০ প্রশ্নোত্তর</li>
-        <li>গল্পে আরবি ১০ খণ্ড</li>
-        <li>Reading Club-এর ১০০ বই</li>
-        <li>আমাদের ২৮টি ইবুক</li>
-        <li>আলিয়া মাদ্রাসার পাঠ্যবই</li>
-        <li>বাংলা থেকে আরবি অভিধান</li>
-        <li>ফ্ল্যাশকার্ড</li>
-        <li>অফলাইনে পড়া</li>
-        <li>পরিবার প্ল্যান</li>
+        <li>আরবি আলাপন পূর্ণ ১০ খণ্ড, মোট ৪,০০০ প্রশ্নোত্তর</li>
+        <li>গল্পে গল্পে আরবি শেখা, পূর্ণ ১০ খণ্ড</li>
+        <li>Reading Club-এর ১০০টি বই</li>
+        <li>আমাদের রচিত ২৮টি প্রিমিয়াম ইবুক (অ্যাপে পড়া)</li>
+        <li>আলিয়া মাদ্রাসার পাঠ্যবই ও বিষয়ভিত্তিক বই</li>
+        <li>নাহু-সরফ ব্যাকরণ পাঠ</li>
+        <li>বাংলা থেকে আরবি শব্দ, রেফারেন্সসহ বিস্তারিত</li>
+        <li>ফ্ল্যাশকার্ড ও SRS রিভিশন</li>
+        <li>হরকত অন/অফ, অডিও উচ্চারণ ও উদাহরণ বাক্য</li>
+        <li>বিজ্ঞাপনমুক্ত, বুকমার্ক ও ক্লাউড সিঙ্ক</li>
+        <li>অফলাইন পড়া ও ভবিষ্যতের সব নতুন বই</li>
+        <li>প্রিমিয়াম সাপোর্ট ও নতুন ফিচারে সবার আগে অ্যাক্সেস</li>
+        <li>পরিবার প্ল্যান (এক পারচেসে পরিবারের একাধিক সদস্য)</li>
       </ul>
     </div>
   </div>
-  <p class="note"><b>মনে রাখুন:</b> রেকর্ড করা কোর্স প্রিমিয়ামের ভেতরে নয়, প্রতিটি কোর্স আলাদা কিনতে হবে।</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>প্ল্যান</th><th>রেগুলার দাম</th><th>প্রি-বুক দাম</th></tr></thead>
+      <tbody>
+        <tr><td>বাৎসরিক (বাংলাদেশ)</td><td>৳২,৯৯৯ / বছর</td><td class="now">৳১,৪৯৯ / বছর</td></tr>
+        <tr><td>বাৎসরিক (প্রবাসী)</td><td>$39.99 / বছর</td><td class="now">$24.99 / বছর</td></tr>
+        <tr class="life"><td>ফাউন্ডিং লাইফটাইম<span class="star">*</span></td><td>—</td><td class="now">৳৮,৯৯৯ / $79.99</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="fine">* ফাউন্ডিং লাইফটাইম শুধু প্রি-বুকের জন্য, সীমিত সংখ্যক — একবার পেমেন্টেই আজীবন প্রিমিয়াম। মাসিক প্ল্যান অ্যাপ লঞ্চের পর আসবে।</p>
+
+  <p class="note"><b>মনে রাখুন:</b> রেকর্ড করা কোর্স কোনো প্ল্যানের ভেতরে নয়, প্রতিটি কোর্স আলাদা কিনতে হবে। প্রিমিয়ামের সব বই শুধু অ্যাপের ভেতরে পড়া যাবে, PDF দেওয়া হবে না।</p>
+
+  <div class="calm">ফ্রি ব্যবহারকারীরা হতাশ হবেন না — দৈনন্দিন ইবাদত ও বেসিক শেখার সবকিছু ফ্রিতেই থাকছে। আর প্রিমিয়ামে পাবেন গভীর শেখার পুরো লাইব্রেরি ও সব অ্যাডভান্সড ফিচার।</div>
+  <div class="thanks">প্রি-বুকের টাকা দিয়ে অ্যাপের উন্নয়ন, সার্ভার ও টিমের খরচ চলবে — আপনাদের সহযোগিতাই মুবীনকে বিশ্বের বাঙালি মুসলমানদের কাছে পৌঁছে দেবে, ইনশাআল্লাহ।</div>
 </section>
 
-<footer class="wrap">সব ছবি মুবীন অ্যাপের আসল স্ক্রিন।</footer>
+<footer class="wrap">মুসকান এরাবিক একাডেমি &nbsp;|&nbsp; উত্তরা, ঢাকা, বাংলাদেশ &nbsp;|&nbsp; muskanarabic.com<br><small>সব ছবি মুবীন অ্যাপের আসল স্ক্রিন।</small></footer>
 
 <button id="scroll" type="button" aria-label="পরের অংশে যান">
   <span id="scroll-text">নিচে যান</span>
