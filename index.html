@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>মুবীন — ফ্রি ও প্রিমিয়াম তুলনা</title>
+<meta name="description" content="মুবীন অ্যাপের ফ্রি ও প্রিমিয়াম প্ল্যানে কী কী পাবেন, আসল স্ক্রিনসহ।">
+<style>
+@font-face{font-family:Kalpurush;src:url(fonts/Kalpurush.ttf) format("truetype");font-display:swap}
+@font-face{font-family:AlQalam;src:url(fonts/AlQalam.ttf) format("truetype");font-display:swap}
+:root{
+  --primary:#0E5E49;--primary-strong:#06352A;--primary-soft:#E3F1EB;
+  --gold:#B08A2E;--gold-soft:#F6EBD0;--gold-text:#6B5210;
+  --bg:#FBF8F1;--surface:#fff;--surface-alt:#F3EEE3;--border:#E4DCCB;
+  --text:#1C1B18;--muted:#5E5A50;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Kalpurush,"Noto Sans Bengali",sans-serif;font-size:18px;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.ar{font-family:AlQalam,serif;direction:rtl}
+
+/* top */
+header{padding:56px 0 24px;text-align:center}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--primary-strong);font-size:30px;font-weight:700}
+.brand .ar{font-size:34px;color:var(--gold)}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.3;margin:14px 0 8px;color:var(--primary-strong)}
+.lead{color:var(--muted);max-width:620px;margin:0 auto}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px 0 0;padding:0;list-style:none}
+
+/* badges */
+.badge{display:inline-block;border-radius:999px;padding:3px 14px;font-size:15px;font-weight:700;white-space:nowrap}
+.b-free{background:var(--primary-soft);color:var(--primary)}
+.b-pro{background:var(--gold-soft);color:var(--gold-text)}
+.b-both{background:linear-gradient(90deg,var(--primary-soft) 50%,var(--gold-soft) 50%);color:var(--primary-strong)}
+
+/* feature sections */
+.feature{display:flex;flex-direction:column;gap:22px;padding:44px 0;border-top:1px solid var(--border)}
+.feature h2{display:flex;align-items:center;gap:10px;font-size:28px;line-height:1.35;margin:10px 0 6px;color:var(--primary-strong)}
+.feature h2::before{content:"";flex:none;width:5px;height:24px;border-radius:3px;background:var(--gold)}
+.feature p.about{color:var(--muted);margin:0 0 16px}
+.plans{display:grid;gap:10px}
+.plan{border-radius:16px;padding:12px 16px;background:var(--surface);border:1px solid var(--border)}
+.plan b{display:block;font-size:15px;margin-bottom:2px}
+.plan.free b{color:var(--primary)}
+.plan.pro b{color:var(--gold-text)}
+.plan.pro{background:#FFFCF4;border-color:#EBDDB5}
+.plan.none{color:var(--muted)}
+.phones{display:flex;gap:16px;justify-content:center}
+.phone{width:min(240px,44vw);flex:none;border-radius:34px;background:#14201C;padding:9px;box-shadow:0 14px 34px rgba(6,53,42,.16)}
+.phone img{display:block;width:100%;border-radius:26px;aspect-ratio:1080/2340;object-fit:cover;background:var(--surface)}
+.phone figcaption{color:#cfd8d3;text-align:center;font-size:13px;padding-top:4px}
+figure{margin:0}
+@media (min-width:860px){
+  .feature{flex-direction:row;align-items:center;gap:48px}
+  .feature .text{flex:1}
+  .feature:nth-of-type(even){flex-direction:row-reverse}
+  .phones{flex:none}
+  .phone{width:230px}
+}
+
+/* pricing */
+#price{padding:56px 0 40px;border-top:1px solid var(--border)}
+#price h2{text-align:center;font-size:32px;color:var(--primary-strong);margin:0 0 24px}
+.cards{display:grid;gap:18px}
+@media (min-width:760px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:26px}
+.card.pro{border:2px solid var(--gold);background:#FFFCF4}
+.card h3{margin:0;font-size:24px}
+.card.pro h3{color:var(--gold-text)}
+.price{font-size:40px;font-weight:700;color:var(--primary-strong);line-height:1.3;margin:8px 0 0}
+.price small{font-size:18px;color:var(--muted);font-weight:400}
+.was{color:var(--muted);font-size:17px}
+.was s{color:var(--muted)}
+.tag{display:inline-block;background:var(--gold);color:#fff;border-radius:999px;padding:2px 12px;font-size:14px;margin-left:6px;vertical-align:middle}
+.card ul{list-style:none;padding:0;margin:18px 0 0}
+.card li{padding:6px 0 6px 30px;position:relative;border-top:1px dashed var(--border)}
+.card li:first-child{border-top:0}
+.card li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--primary);font-weight:700}
+.card.pro li::before{color:var(--gold)}
+.note{margin:22px auto 0;max-width:760px;text-align:center;background:var(--surface-alt);border-radius:16px;padding:14px 18px;color:var(--muted)}
+.note b{color:var(--text)}
+footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
+
+/* fixed scroll button */
+#scroll{position:fixed;right:18px;bottom:18px;z-index:9;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;
+  background:var(--primary);color:#fff;font:inherit;font-size:16px;padding:12px 20px;box-shadow:0 8px 22px rgba(6,53,42,.28);cursor:pointer}
+#scroll svg{width:18px;height:18px;transition:transform .2s}
+#scroll.up svg{transform:rotate(180deg)}
+#scroll:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="brand"><span>মুবীন</span><span class="ar">مُبِين</span></div>
+  <h1>ফ্রি আর প্রিমিয়ামে কী পাবেন</h1>
+  <p class="lead">নিচের প্রতিটি অংশে অ্যাপের আসল স্ক্রিন। পাশে লেখা আছে ফ্রি প্ল্যানে কী আছে আর প্রিমিয়ামে কী যোগ হয়।</p>
+  <ul class="legend">
+    <li><span class="badge b-free">ফ্রি</span></li>
+    <li><span class="badge b-pro">প্রিমিয়াম</span></li>
+    <li><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></li>
+  </ul>
+</header>
+
+<main class="wrap">
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-free">ফ্রি</span>
+    <h2>হোম ও নামাজের সময়</h2>
+    <p class="about">আপনার শহরের নামাজের সময়, হিজরি-বাংলা-ইংরেজি তারিখ, সাহরি-ইফতার আর আজকের একটি আরবি শব্দ।</p>
+    <div class="plans">
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>পুরোটা ফ্রি।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>একই, কোনো পার্থক্য নেই।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/home_bn.jpg" alt="মুবীন অ্যাপের হোম স্ক্রিন" loading="lazy"></figure>
+    <figure class="phone"><img src="img/prayer.jpg" alt="নামাজের সময়ের স্ক্রিন" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-free">ফ্রি</span>
+    <h2>কিবলা ও তাসবীহ</h2>
+    <p class="about">কম্পাসে কিবলার দিক, আর চাপ দিয়ে গোনার তাসবীহ: ৩৩, ৩৪ বা ১০০ বার।</p>
+    <div class="plans">
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>পুরোটা ফ্রি।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>একই, কোনো পার্থক্য নেই।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/qibla.jpg" alt="কিবলা কম্পাসের স্ক্রিন" loading="lazy"></figure>
+    <figure class="phone"><img src="img/tasbih.jpg" alt="তাসবীহ গোনার স্ক্রিন" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-free">ফ্রি</span>
+    <h2>কুরআন</h2>
+    <p class="about">সূরার তালিকা আর মুসহাফের মতো পাতা, হাফস লিপিতে।</p>
+    <div class="plans">
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>পুরো কুরআন ফ্রি।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>একই, কোনো পার্থক্য নেই।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/quran_index.jpg" alt="কুরআনের সূরা তালিকা" loading="lazy"></figure>
+    <figure class="phone"><img src="img/quran_page.jpg" alt="কুরআনের একটি পাতা" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
+    <h2>আরবি আলাপন কোর্স</h2>
+    <p class="about">দুজনের কথোপকথনে সহজ আরবি। প্রতিটি পাঠে উচ্চারণ, বাংলা অর্থ আর হরকত চালু-বন্ধের সুবিধা।</p>
+    <div class="plans">
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>প্রথম খণ্ডের পাঠ।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>পুরো ১০ খণ্ড, সঙ্গে ৪,০০০ প্রশ্নোত্তর।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/learn.jpg" alt="আরবি আলাপন কোর্সের স্ক্রিন" loading="lazy"></figure>
+    <figure class="phone"><img src="img/lesson.jpg" alt="একটি পাঠের কথোপকথন" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-pro">প্রিমিয়াম</span>
+    <h2>শব্দ শিখুন: ফ্ল্যাশকার্ড</h2>
+    <p class="about">প্রতিটি পাঠের শব্দ কার্ডে। অর্থ মনে করে চাপ দিন, ভুল শব্দ আবার আসবে।</p>
+    <div class="plans">
+      <div class="plan free none"><b>ফ্রি প্ল্যানে</b>নেই।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>সব পাঠের ফ্ল্যাশকার্ড।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/words.jpg" alt="শব্দের ফ্ল্যাশকার্ড" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
+    <h2>কুইজ</h2>
+    <p class="about">শব্দ বা পুরো বাক্য দিয়ে কুইজ, শেষে ফলাফল।</p>
+    <div class="plans">
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>প্রথম খণ্ডের কুইজ।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>১০ খণ্ডের ৪,০০০ প্রশ্নোত্তর।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/quiz_setup.jpg" alt="কুইজ শুরুর স্ক্রিন" loading="lazy"></figure>
+    <figure class="phone"><img src="img/quiz_done.jpg" alt="কুইজের ফলাফল" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
+    <h2>লাইব্রেরি</h2>
+    <p class="about">বিষয় অনুযায়ী তাক, সূচিপত্র আর যেখানে থেমেছিলেন সেখান থেকে পড়া।</p>
+    <div class="plans">
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>বাছাই করা কিছু বই।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>Reading Club-এর ১০০ বই আর আমাদের ২৮টি ইবুক।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/library.jpg" alt="লাইব্রেরির স্ক্রিন" loading="lazy"></figure>
+    <figure class="phone"><img src="img/book.jpg" alt="একটি বইয়ের সূচিপত্র" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
+    <h2>বই পড়া</h2>
+    <p class="about">আরবির নিচে বাংলা অর্থ, লেখার আকার আর পাতার রং নিজের মতো।</p>
+    <div class="plans">
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>ইন্টারনেট থাকলে পড়া।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>অফলাইনেও পড়া।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/reader.jpg" alt="বই পড়ার স্ক্রিন" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-pro">প্রিমিয়াম</span>
+    <h2>গল্পে আরবি</h2>
+    <p class="about">ছোট ছোট গল্পে আরবি পড়া, প্রতিটি অনুচ্ছেদের বাংলা অর্থ, শেষে গল্পের কুইজ।</p>
+    <div class="plans">
+      <div class="plan free none"><b>ফ্রি প্ল্যানে</b>নেই।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>পুরো ১০ খণ্ড।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/story.jpg" alt="আরবি গল্পের স্ক্রিন" loading="lazy"></figure>
+    <figure class="phone"><img src="img/story_quiz.jpg" alt="গল্পের কুইজ" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
+    <h2>অভিধান</h2>
+    <p class="about">আরবি শব্দ লিখুন, হরকতসহ শব্দ আর বাংলা অর্থ দেখুন।</p>
+    <div class="plans">
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>আরবি থেকে বাংলা।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>বাংলা থেকে আরবিও।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/dictionary_bn.jpg" alt="অভিধানের খোঁজার স্ক্রিন" loading="lazy"></figure>
+    <figure class="phone"><img src="img/dictionary_word_bn.jpg" alt="অভিধানে একটি শব্দের অর্থ" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-pro">প্রিমিয়াম</span>
+    <h2>কোর্স ও পাঠ্যবই</h2>
+    <p class="about">শ্রেণি অনুযায়ী সাজানো পাঠ্যবই আর রেকর্ড করা কোর্স।</p>
+    <div class="plans">
+      <div class="plan free none"><b>ফ্রি প্ল্যানে</b>নেই।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>আলিয়া মাদ্রাসার পাঠ্যবই। রেকর্ড করা কোর্স আলাদা কিনতে হবে।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/textbooks.jpg" alt="কোর্স ও পাঠ্যবইয়ের স্ক্রিন" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="text">
+    <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
+    <h2>আমার শেখা ও পরিবার</h2>
+    <p class="about">কত পাঠ শেষ, টানা কত দিন শিখছেন, ভাষা আর রঙ বদলানো।</p>
+    <div class="plans">
+      <div class="plan free"><b>ফ্রি প্ল্যানে</b>নিজের অগ্রগতি আর সেটিংস।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>পরিবার প্ল্যান: পরিবারের সবাই একসাথে।</div>
+    </div>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="img/settings_bn.jpg" alt="প্রোফাইল ও সেটিংসের স্ক্রিন" loading="lazy"></figure>
+  </div>
+</section>
+
+</main>
+
+<section id="price" class="wrap">
+  <h2>দাম</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>ফ্রি</h3>
+      <p class="price">৳০</p>
+      <ul>
+        <li>কুরআন, নামাজের সময়, কিবলা, তাসবীহ</li>
+        <li>আরবি আলাপনের প্রথম খণ্ড ও কুইজ</li>
+        <li>বাছাই করা কিছু বই</li>
+        <li>আরবি থেকে বাংলা অভিধান</li>
+      </ul>
+    </div>
+    <div class="card pro">
+      <h3>প্রিমিয়াম <span class="tag">প্রি-বুক</span></h3>
+      <p class="price">৳১,৪৯৯ <small>/ বছর</small></p>
+      <p class="was">রেগুলার দাম <s>৳২,৯৯৯ / বছর</s></p>
+      <ul>
+        <li>আরবি আলাপন ১০ খণ্ড, ৪,০০০ প্রশ্নোত্তর</li>
+        <li>গল্পে আরবি ১০ খণ্ড</li>
+        <li>Reading Club-এর ১০০ বই</li>
+        <li>আমাদের ২৮টি ইবুক</li>
+        <li>আলিয়া মাদ্রাসার পাঠ্যবই</li>
+        <li>বাংলা থেকে আরবি অভিধান</li>
+        <li>ফ্ল্যাশকার্ড</li>
+        <li>অফলাইনে পড়া</li>
+        <li>পরিবার প্ল্যান</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note"><b>মনে রাখুন:</b> রেকর্ড করা কোর্স প্রিমিয়ামের ভেতরে নয়, প্রতিটি কোর্স আলাদা কিনতে হবে।</p>
+</section>
+
+<footer class="wrap">সব ছবি মুবীন অ্যাপের আসল স্ক্রিন।</footer>
+
+<button id="scroll" type="button" aria-label="পরের অংশে যান">
+  <span id="scroll-text">নিচে যান</span>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+
+<script>
+(() => {
+  const btn = document.getElementById('scroll');
+  const label = document.getElementById('scroll-text');
+  const stops = () => [...document.querySelectorAll('.feature, #price')];
+  const atEnd = () => window.innerHeight + window.scrollY >= document.body.scrollHeight - 40;
+  const update = () => {
+    const end = atEnd();
+    btn.classList.toggle('up', end);
+    label.textContent = end ? 'উপরে যান' : 'নিচে যান';
+    btn.setAttribute('aria-label', end ? 'একদম উপরে যান' : 'পরের অংশে যান');
+  };
+  btn.addEventListener('click', () => {
+    if (atEnd()) { window.scrollTo({top: 0}); return; }
+    const next = stops().find(s => s.getBoundingClientRect().top > 24);
+    (next || document.getElementById('price')).scrollIntoView();
+  });
+  addEventListener('scroll', update, {passive: true});
+  update();
+})();
+</script>
+</body>
+</html>
