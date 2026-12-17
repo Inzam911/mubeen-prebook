@@ -107,11 +107,23 @@ footer small{font-size:13px}
 footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
 
 /* fixed scroll button */
-#scroll{position:fixed;right:18px;bottom:18px;z-index:9;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;
+#scroll{position:fixed;right:18px;bottom:92px;z-index:9;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;
   background:var(--primary);color:#fff;font:inherit;font-size:16px;padding:12px 20px;box-shadow:0 8px 22px rgba(6,53,42,.28);cursor:pointer}
 #scroll svg{width:18px;height:18px;transition:transform .2s}
 #scroll.up svg{transform:rotate(180deg)}
 #scroll:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* pre-book CTA */
+.cta{display:block;text-align:center;margin:26px auto;max-width:560px;background:linear-gradient(135deg,#0E5E49,#06352A);color:#fff;text-decoration:none;border-radius:18px;padding:18px 22px;box-shadow:0 12px 28px rgba(6,53,42,.30)}
+.cta b{display:block;font-size:24px;line-height:1.35}
+.cta span{display:block;font-size:16px;opacity:.92}
+.cta:hover{filter:brightness(1.08)}
+#prebook-bar{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;background:rgba(6,53,42,.97);color:#fff;padding:12px 16px;box-shadow:0 -8px 24px rgba(6,53,42,.30)}
+#prebook-bar .pb-txt{font-weight:700;font-size:18px}
+#prebook-bar .pb-txt s{opacity:.65;font-weight:400}
+#prebook-bar a{background:#C9A227;color:#06352A;font-weight:700;text-decoration:none;border-radius:999px;padding:12px 28px;font-size:19px;white-space:nowrap}
+#prebook-bar a:hover{filter:brightness(1.08)}
+@media(max-width:560px){#prebook-bar .pb-txt{display:none}#prebook-bar a{flex:1;text-align:center}}
 </style>
 </head>
 <body>
@@ -122,6 +134,7 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
   <h1>ফ্রি আর প্রিমিয়ামে কী পাবেন</h1>
   <p class="lead">নিচের প্রতিটি অংশে অ্যাপের আসল স্ক্রিন। পাশে লেখা আছে ফ্রি প্ল্যানে কী আছে আর প্রিমিয়ামে কী যোগ হয়।</p>
   <a class="offer" href="#price">প্রি-বুকে বিশেষ ছাড় — দাম দেখুন</a>
+  <a class="cta" href="https://dashboard.muskanarabic.com/prebook.php"><b>প্রি-বুক করুন — মাত্র ৳১,৪৯৯</b><span>রেগুলার ৳২,৯৯৯ · লঞ্চের আগের বিশেষ দাম, সীমিত সময়ের জন্য</span></a>
   <ul class="legend">
     <li><span class="badge b-free">ফ্রি</span></li>
     <li><span class="badge b-pro">প্রিমিয়াম</span></li>
@@ -224,6 +237,8 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
     <figure class="phone"><img src="img/quiz_setup.jpg" alt="কুইজ শুরুর স্ক্রিন" loading="lazy"></figure>
     <figure class="phone"><img src="img/quiz_done.jpg" alt="কুইজের ফলাফল" loading="lazy"></figure>
   </div>
+
+<a class="cta" href="https://dashboard.muskanarabic.com/prebook.php"><b>প্রি-বুক করুন — মাত্র ৳১,৪৯৯</b><span>রেগুলার ৳২,৯৯৯ · লঞ্চের আগের বিশেষ দাম, সীমিত সময়ের জন্য</span></a>
 </section>
 
 <section class="feature">
@@ -382,10 +397,13 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
 
   <div class="calm">ফ্রি ব্যবহারকারীরা হতাশ হবেন না — দৈনন্দিন ইবাদত ও বেসিক শেখার সবকিছু ফ্রিতেই থাকছে। আর প্রিমিয়ামে পাবেন গভীর শেখার পুরো লাইব্রেরি ও সব অ্যাডভান্সড ফিচার।</div>
   <div class="thanks">প্রি-বুকের টাকা দিয়ে অ্যাপের উন্নয়ন, সার্ভার ও টিমের খরচ চলবে — আপনাদের সহযোগিতাই মুবীনকে বিশ্বের বাঙালি মুসলমানদের কাছে পৌঁছে দেবে, ইনশাআল্লাহ।</div>
+
+<a class="cta" href="https://dashboard.muskanarabic.com/prebook.php"><b>প্রি-বুক করুন — মাত্র ৳১,৪৯৯</b><span>রেগুলার ৳২,৯৯৯ · লঞ্চের আগের বিশেষ দাম, সীমিত সময়ের জন্য</span></a>
 </section>
 
 <footer class="wrap">মুসকান এরাবিক একাডেমি &nbsp;|&nbsp; উত্তরা, ঢাকা, বাংলাদেশ &nbsp;|&nbsp; muskanarabic.com<br><small>সব ছবি মুবীন অ্যাপের আসল স্ক্রিন।</small></footer>
 
+<div id="prebook-bar"><span class="pb-txt">মুবীন প্রিমিয়াম প্রি-বুক <s>৳২,৯৯৯</s> ৳১,৪৯৯</span><a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন ৳১,৪৯৯</a></div>
 <button id="scroll" type="button" aria-label="পরের অংশে যান">
   <span id="scroll-text">নিচে যান</span>
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
