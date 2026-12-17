@@ -9,7 +9,7 @@
 <meta name="description" content="মুবীন অ্যাপের ফ্রি ও প্রিমিয়াম প্ল্যানে কী কী পাবেন, আসল স্ক্রিনসহ। প্রি-বুকিং চলছে।">
 <meta property="og:title" content="মুবীন — ফ্রি ও প্রিমিয়াম তুলনা">
 <meta property="og:description" content="কথোপকথন, আরবি গল্প, বাংলা-আরবি অভিধান, কোরআন আর সাধারণ জ্ঞান। প্রি-বুকিং চলছে।">
-<meta property="og:image" content="https://inzam911.github.io/mubeen-compare/img/cover-wide.jpg">
+<meta property="og:image" content="https://inzam911.github.io/mubeen-prebook/img/cover-wide.jpg">
 <style>
 @font-face{font-family:Kalpurush;src:url(fonts/Kalpurush.ttf) format("truetype");font-display:swap}
 @font-face{font-family:AlQalam;src:url(fonts/AlQalam.ttf) format("truetype");font-display:swap}
@@ -63,16 +63,21 @@ h1{font-size:clamp(30px,5vw,46px);line-height:1.3;margin:0 0 10px;color:var(--pr
 .b-both{background:linear-gradient(90deg,var(--primary-soft) 50%,var(--gold-soft) 50%);color:var(--primary-deep)}
 
 /* at a glance */
-.glance{margin:34px auto 10px;max-width:760px;background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:12px 24px 20px}
+.glance{margin:34px auto 10px;max-width:760px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 24px 20px}
 .glance h2{margin:10px 0 4px;font-size:20px;font-weight:400;color:var(--gold-text);text-align:center}
 .glance table{width:100%;border-collapse:collapse;font-size:17px}
 .glance th{font-weight:400;color:#fff;background:var(--primary);padding:10px 12px;text-align:center}
-.glance th:first-child{text-align:left;border-radius:12px 0 0 12px}.glance th:last-child{border-radius:0 12px 12px 0}
+.glance th:first-child{text-align:left}
+.glance th,.glance td{border-radius:0!important}.glance td{border-left:0!important;border-right:0!important;border-top:0}
 .glance td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:center;white-space:nowrap}
 .glance td:first-child{text-align:left;white-space:normal}
 .glance tbody tr:nth-child(even) td{background:var(--cream)}
 .glance td a{color:var(--text);text-decoration:none}.glance td a:hover{color:var(--primary)}
-.glance .yes{color:var(--primary)}.glance .part{color:var(--gold-text)}.glance .no{color:#9aa}
+.glance .yes{color:var(--primary);display:inline-flex;align-items:center;gap:6px}.glance .part{color:var(--gold-text)}.glance .no{color:#b8bdbd}
+.tick{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--primary);color:#fff;font-style:normal;font-size:14px;line-height:1;box-shadow:0 1px 3px rgba(15,95,74,.25)}
+.tick::after{content:"✓";font-weight:700}
+.glance td:last-child .tick{background:linear-gradient(145deg,#e2b44e,#b8862b);box-shadow:0 1px 4px rgba(184,134,43,.4)}
+.glance td:last-child .yes{color:var(--gold-text)}
 
 /* feature sections */
 .feature{display:flex;flex-direction:column;gap:24px;margin:26px 0;padding:30px 24px;background:var(--surface);border:1px solid var(--border);border-radius:26px;scroll-margin-top:16px}
@@ -209,18 +214,18 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
       <table>
         <thead><tr><th>ফিচার</th><th>ফ্রি</th><th>প্রিমিয়াম</th></tr></thead>
         <tbody>
-        <tr><td><a href="#f1">হোম ও নামাজের সময়</a></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
-        <tr><td><a href="#f2">কিবলা ও তাসবীহ</a></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
-        <tr><td><a href="#f3">কুরআন</a></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
-        <tr><td><a href="#f4">আরবি আলাপন</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes">✓ পুরোটা</span></td></tr>
-        <tr><td><a href="#f5">শব্দ শিখুন: ফ্ল্যাশকার্ড</a></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td></tr>
-        <tr><td><a href="#f6">কুইজ ও প্রশ্নোত্তর</a></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td></tr>
-        <tr><td><a href="#f7">লাইব্রেরি</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes">✓ পুরোটা</span></td></tr>
-        <tr><td><a href="#f8">বই পড়া</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes">✓ পুরোটা</span></td></tr>
-        <tr><td><a href="#f9">গল্পে আরবি</a></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td></tr>
-        <tr><td><a href="#f10">অভিধান</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes">✓ পুরোটা</span></td></tr>
-        <tr><td><a href="#f11">পাঠ্যবই</a></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td></tr>
-        <tr><td><a href="#f12">আমার শেখা ও পরিবার</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes">✓ পুরোটা</span></td></tr>
+        <tr><td><a href="#f1">হোম ও নামাজের সময়</a></td><td><span class="yes"><i class="tick"></i></span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
+        <tr><td><a href="#f2">কিবলা ও তাসবীহ</a></td><td><span class="yes"><i class="tick"></i></span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
+        <tr><td><a href="#f3">কুরআন</a></td><td><span class="yes"><i class="tick"></i></span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
+        <tr><td><a href="#f4">আরবি আলাপন</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes"><i class="tick"></i>পুরোটা</span></td></tr>
+        <tr><td><a href="#f5">শব্দ শিখুন: ফ্ল্যাশকার্ড</a></td><td><span class="no">—</span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
+        <tr><td><a href="#f6">কুইজ ও প্রশ্নোত্তর</a></td><td><span class="no">—</span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
+        <tr><td><a href="#f7">লাইব্রেরি</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes"><i class="tick"></i>পুরোটা</span></td></tr>
+        <tr><td><a href="#f8">বই পড়া</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes"><i class="tick"></i>পুরোটা</span></td></tr>
+        <tr><td><a href="#f9">গল্পে আরবি</a></td><td><span class="no">—</span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
+        <tr><td><a href="#f10">অভিধান</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes"><i class="tick"></i>পুরোটা</span></td></tr>
+        <tr><td><a href="#f11">পাঠ্যবই</a></td><td><span class="no">—</span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
+        <tr><td><a href="#f12">আমার শেখা ও পরিবার</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes"><i class="tick"></i>পুরোটা</span></td></tr>
         </tbody>
       </table>
     </div>
