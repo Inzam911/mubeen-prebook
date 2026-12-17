@@ -45,8 +45,8 @@ a{color:inherit}
 .btn.line{border:1.5px solid var(--gold);color:var(--gold-text)}
 
 /* banner: the cover picture */
-.banner{max-width:1100px;margin:0 auto;padding:0 20px}
-.banner picture,.banner img{display:block;width:100%;border-radius:24px}
+.banner{max-width:900px;margin:0 auto;padding:0 20px}
+.banner picture,.banner img{display:block;width:100%;height:auto;border-radius:24px}
 .banner img{box-shadow:0 18px 40px rgba(0,59,46,.12);background:var(--cream)}
 
 /* intro */
@@ -63,12 +63,16 @@ h1{font-size:clamp(30px,5vw,46px);line-height:1.3;margin:0 0 10px;color:var(--pr
 .b-both{background:linear-gradient(90deg,var(--primary-soft) 50%,var(--gold-soft) 50%);color:var(--primary-deep)}
 
 /* at a glance */
-.glance{margin:34px 0 10px;background:var(--surface);border:1px solid var(--border);border-radius:26px;padding:12px 44px 18px}
+.glance{margin:34px auto 10px;max-width:760px;background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:12px 24px 20px}
 .glance h2{margin:10px 0 4px;font-size:20px;font-weight:400;color:var(--gold-text);text-align:center}
-.glance .list{display:grid;gap:0 48px}
-@media (min-width:720px){.glance .list{grid-template-columns:1fr 1fr}}
-.glance a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 2px;border-bottom:1px dashed var(--border);text-decoration:none}
-.glance a:hover span:first-child{color:var(--primary)}
+.glance table{width:100%;border-collapse:collapse;font-size:17px}
+.glance th{font-weight:400;color:#fff;background:var(--primary);padding:10px 12px;text-align:center}
+.glance th:first-child{text-align:left;border-radius:12px 0 0 12px}.glance th:last-child{border-radius:0 12px 12px 0}
+.glance td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:center;white-space:nowrap}
+.glance td:first-child{text-align:left;white-space:normal}
+.glance tbody tr:nth-child(even) td{background:var(--cream)}
+.glance td a{color:var(--text);text-decoration:none}.glance td a:hover{color:var(--primary)}
+.glance .yes{color:var(--primary)}.glance .part{color:var(--gold-text)}.glance .no{color:#9aa}
 
 /* feature sections */
 .feature{display:flex;flex-direction:column;gap:24px;margin:26px 0;padding:30px 24px;background:var(--surface);border:1px solid var(--border);border-radius:26px;scroll-margin-top:16px}
@@ -95,7 +99,7 @@ figure{margin:0}
   .banner{padding:0 14px}.banner img{border-radius:20px}
   .intro{padding-top:30px}
   .actions{flex-direction:column;align-items:stretch;max-width:340px;margin-left:auto;margin-right:auto}
-  .glance{padding:6px 16px}
+  .glance{padding:6px 10px 12px}.glance table{font-size:15px}.glance th,.glance td{padding:9px 6px}
   .feature{gap:18px;margin:18px 0;padding:22px 14px 14px;border-radius:22px}
   .feature .text{padding:0 4px}
   .feature h2{font-size:25px}
@@ -189,7 +193,7 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
 <div class="banner">
   <picture>
     <source media="(max-width:700px)" srcset="img/cover-mobile.jpg">
-    <img src="img/cover-wide.jpg" srcset="img/cover-wide.jpg 1640w, img/cover-wide@2x.jpg 3280w" sizes="(max-width:1100px) 100vw, 1060px" width="1640" height="814" alt="মুবীন — কথোপকথন, আরবি গল্প, বাংলা-আরবি অভিধান, কোরআন, সাধারণ জ্ঞান। প্রি-বুক চলছে বিশেষ ছাড়ে।">
+    <img src="img/cover-wide.jpg" srcset="img/cover-wide.jpg 1640w, img/cover-wide@2x.jpg 3280w" sizes="(max-width:900px) 100vw, 860px" width="1640" height="814" alt="মুবীন — কথোপকথন, আরবি গল্প, বাংলা-আরবি অভিধান, কোরআন, সাধারণ জ্ঞান। প্রি-বুক চলছে বিশেষ ছাড়ে।">
   </picture>
 </div>
 
@@ -203,20 +207,23 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
     </div>
     <div class="glance">
       <h2>এক নজরে</h2>
-      <div class="list">
-      <a href="#f1"><span>হোম ও নামাজের সময়</span><span class="badge b-free">ফ্রি</span></a>
-      <a href="#f2"><span>কিবলা ও তাসবীহ</span><span class="badge b-free">ফ্রি</span></a>
-      <a href="#f3"><span>কুরআন</span><span class="badge b-free">ফ্রি</span></a>
-      <a href="#f4"><span>আরবি আলাপন</span><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></a>
-      <a href="#f5"><span>শব্দ শিখুন: ফ্ল্যাশকার্ড</span><span class="badge b-pro">প্রিমিয়াম</span></a>
-      <a href="#f6"><span>কুইজ ও প্রশ্নোত্তর</span><span class="badge b-pro">প্রিমিয়াম</span></a>
-      <a href="#f7"><span>লাইব্রেরি</span><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></a>
-      <a href="#f8"><span>বই পড়া</span><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></a>
-      <a href="#f9"><span>গল্পে আরবি</span><span class="badge b-pro">প্রিমিয়াম</span></a>
-      <a href="#f10"><span>অভিধান</span><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></a>
-      <a href="#f11"><span>পাঠ্যবই</span><span class="badge b-pro">প্রিমিয়াম</span></a>
-      <a href="#f12"><span>আমার শেখা ও পরিবার</span><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></a>
-      </div>
+      <table>
+        <thead><tr><th>ফিচার</th><th>ফ্রি</th><th>প্রিমিয়াম</th></tr></thead>
+        <tbody>
+        <tr><td><a href="#f1">হোম ও নামাজের সময়</a></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+        <tr><td><a href="#f2">কিবলা ও তাসবীহ</a></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+        <tr><td><a href="#f3">কুরআন</a></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+        <tr><td><a href="#f4">আরবি আলাপন</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes">✓ পুরোটা</span></td></tr>
+        <tr><td><a href="#f5">শব্দ শিখুন: ফ্ল্যাশকার্ড</a></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td></tr>
+        <tr><td><a href="#f6">কুইজ ও প্রশ্নোত্তর</a></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td></tr>
+        <tr><td><a href="#f7">লাইব্রেরি</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes">✓ পুরোটা</span></td></tr>
+        <tr><td><a href="#f8">বই পড়া</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes">✓ পুরোটা</span></td></tr>
+        <tr><td><a href="#f9">গল্পে আরবি</a></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td></tr>
+        <tr><td><a href="#f10">অভিধান</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes">✓ পুরোটা</span></td></tr>
+        <tr><td><a href="#f11">পাঠ্যবই</a></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td></tr>
+        <tr><td><a href="#f12">আমার শেখা ও পরিবার</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes">✓ পুরোটা</span></td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
