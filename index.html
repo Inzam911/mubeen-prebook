@@ -4,205 +4,204 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>মুবীন — ফ্রি ও প্রিমিয়াম তুলনা</title>
-<meta name="claude:search" content="A Bengali landing page comparing the free and premium plans of an Arabic and Quran learning app. Each feature section shows real app screenshots in phone frames with badges and plan notes, ending with a price table for yearly and lifetime plans. Also known as a pricing or plan comparison page.">
+<meta name="claude:search" content="A Bengali landing page comparing the free and premium plans of an Arabic and Quran learning app. Each feature section shows real app screenshots in phone frames with badges and plan notes, ending with a price table for yearly and lifetime plans and a pre-booking link. Also known as a pricing or plan comparison page.">
 <meta name="color-scheme" content="light">
-<meta name="description" content="মুবীন অ্যাপের ফ্রি ও প্রিমিয়াম প্ল্যানে কী কী পাবেন, আসল স্ক্রিনসহ।">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<meta name="description" content="মুবীন অ্যাপের ফ্রি ও প্রিমিয়াম প্ল্যানে কী কী পাবেন, আসল স্ক্রিনসহ। প্রি-বুকিং চলছে।">
+<meta property="og:title" content="মুবীন — ফ্রি ও প্রিমিয়াম তুলনা">
+<meta property="og:description" content="কথোপকথন, আরবি গল্প, বাংলা-আরবি অভিধান, কোরআন আর সাধারণ জ্ঞান। প্রি-বুকিং চলছে।">
+<meta property="og:image" content="https://inzam911.github.io/mubeen-compare/img/cover-wide.jpg">
 <style>
 @font-face{font-family:Kalpurush;src:url(fonts/Kalpurush.ttf) format("truetype");font-display:swap}
 @font-face{font-family:AlQalam;src:url(fonts/AlQalam.ttf) format("truetype");font-display:swap}
 :root{
-  --primary:#064E3B;--primary-strong:#064E3B;--primary-soft:#E4F2EB;
-  --gold:#C5A044;--gold-soft:#F6EBD0;--gold-text:#6B5210;
-  --bg:#FAF8F1;--surface:#fff;--surface-alt:#F3EEE3;--border:#E4DCCB;
+  --primary:#005441;--primary-deep:#003B2E;--primary-soft:#E3F1EB;
+  --gold:#B08A2E;--gold-bright:#E8C766;--gold-soft:#F6EBD0;--gold-text:#6B5210;
+  --bg:#FAF8F1;--cream:#F7F1E3;--surface:#fff;--surface-alt:#F3EEE3;--border:#E4DCCB;
   --text:#1C1B18;--muted:#5E5A50;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:"Hind Siliguri",Kalpurush,"Noto Sans Bengali",sans-serif;font-size:18px;line-height:1.6}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.ar{font-family:"Noto Naskh Arabic",AlQalam,serif;direction:rtl}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Kalpurush,"Noto Sans Bengali",sans-serif;font-size:18px;line-height:1.6;padding-bottom:78px}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.ar{font-family:AlQalam,serif;direction:rtl}
 
-/* top */
-header{padding:56px 0 24px;text-align:center}
-.brand{display:inline-flex;align-items:center;gap:10px;color:var(--primary-strong);font-size:30px;font-weight:700}
-.brand .ar{font-size:34px;color:var(--gold)}
-h1{font-size:clamp(28px,5vw,44px);line-height:1.3;margin:14px 0 8px;color:var(--primary-strong)}
-.lead{color:var(--muted);max-width:620px;margin:0 auto}
-.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px 0 0;padding:0;list-style:none}
+/* pre-book strip */
+.strip{background:var(--primary-deep);color:#F7F1E3;font-size:16px;text-align:center;padding:8px 14px;border-bottom:2px solid var(--gold)}
+.strip b{color:var(--gold-bright);font-weight:400}
+.strip a{color:var(--gold-bright);white-space:nowrap}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--primary)}
+.logo .bn{font-size:28px;line-height:1}
+.logo .ar{font-size:30px;line-height:1;color:var(--gold)}
+.logo .rule{width:1.5px;height:26px;background:var(--gold);opacity:.6}
+.logo small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:10px 22px;font-size:17px;text-decoration:none;white-space:nowrap}
+.btn.main{background:var(--primary);color:#fff}
+.btn.gold{background:var(--gold-bright);color:var(--primary-deep)}
+.btn.line{border:1.5px solid var(--gold);color:var(--gold-text)}
+
+/* banner: the cover picture */
+.banner{max-width:1280px;margin:0 auto;padding:0 20px}
+.banner picture,.banner img{display:block;width:100%;border-radius:24px}
+.banner img{box-shadow:0 18px 40px rgba(0,59,46,.12);background:var(--cream)}
+
+/* intro */
+.intro{text-align:center;padding:40px 0 10px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.3;margin:0 0 10px;color:var(--primary);font-weight:400}
+.lead{color:var(--muted);max-width:640px;margin:0 auto}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:24px 0 0}
+.actions .btn{padding:13px 28px;font-size:19px}
 
 /* badges */
-.badge{display:inline-block;border-radius:999px;padding:3px 14px;font-size:15px;font-weight:700;white-space:nowrap}
+.badge{display:inline-block;border-radius:999px;padding:2px 13px;font-size:15px;white-space:nowrap}
 .b-free{background:var(--primary-soft);color:var(--primary)}
 .b-pro{background:var(--gold-soft);color:var(--gold-text)}
-.b-both{background:linear-gradient(90deg,var(--primary-soft) 50%,var(--gold-soft) 50%);color:var(--primary-strong)}
+.b-both{background:linear-gradient(90deg,var(--primary-soft) 50%,var(--gold-soft) 50%);color:var(--primary-deep)}
+
+/* at a glance */
+.glance{margin:34px auto 10px;max-width:900px;background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:10px 22px}
+.glance h2{margin:10px 0 4px;font-size:20px;font-weight:400;color:var(--gold-text);text-align:center}
+.glance .list{display:grid;gap:0 32px}
+@media (min-width:720px){.glance .list{grid-template-columns:1fr 1fr}}
+.glance a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 2px;border-bottom:1px dashed var(--border);text-decoration:none}
+.glance a:hover span:first-child{color:var(--primary)}
 
 /* feature sections */
-.feature{display:flex;flex-direction:column;gap:22px;padding:44px 0;border-top:1px solid var(--border)}
-.feature h2{display:flex;align-items:center;gap:10px;font-size:28px;line-height:1.35;margin:10px 0 6px;color:var(--primary-strong)}
+.feature{display:flex;flex-direction:column;gap:24px;margin:26px 0;padding:30px 24px;background:var(--surface);border:1px solid var(--border);border-radius:26px;scroll-margin-top:16px}
+.feature h2{display:flex;align-items:center;gap:10px;font-size:28px;line-height:1.35;margin:10px 0 6px;color:var(--primary);font-weight:400}
 .feature h2::before{content:"";flex:none;width:5px;height:24px;border-radius:3px;background:var(--gold)}
 .feature p.about{color:var(--muted);margin:0 0 16px}
 .plans{display:grid;gap:10px}
-.plan{border-radius:16px;padding:12px 16px;background:var(--surface);border:1px solid var(--border)}
-.plan b{display:block;font-size:15px;margin-bottom:2px}
+.plan{border-radius:16px;padding:12px 16px;background:var(--bg);border:1px solid var(--border)}
+.plan b{display:block;font-size:15px;font-weight:400;margin-bottom:2px}
 .plan.free b{color:var(--primary)}
 .plan.pro b{color:var(--gold-text)}
 .plan.pro{background:#FFFCF4;border-color:#EBDDB5}
 .plan.none{color:var(--muted)}
-.phones{display:flex;gap:16px;justify-content:center}
-.phone{width:min(240px,44vw);flex:none;border-radius:34px;background:#14201C;padding:9px;box-shadow:0 14px 34px rgba(6,53,42,.16)}
-.phone img{display:block;width:100%;border-radius:26px;aspect-ratio:1080/2340;object-fit:cover;background:var(--surface)}
-.phone figcaption{color:#cfd8d3;text-align:center;font-size:13px;padding-top:4px}
+.phones{display:flex;gap:14px;justify-content:center;background:var(--cream);border-radius:20px;padding:22px 14px}
+.phone{width:min(220px,40vw);flex:none;border-radius:32px;background:var(--primary-deep);padding:8px;box-shadow:0 0 0 1.5px rgba(176,138,46,.55),0 14px 30px rgba(0,59,46,.16)}
+.phone img{display:block;width:100%;border-radius:25px;aspect-ratio:1080/2340;object-fit:cover;background:var(--surface)}
 figure{margin:0}
+@media (max-width:600px){.wrap{padding:0 14px}.feature{padding:22px 16px;border-radius:22px}.phones{padding:16px 8px;gap:10px}.phone{width:min(220px,36vw);border-radius:26px;padding:6px}.phone img{border-radius:20px}.banner{padding:0 14px}}
 @media (min-width:860px){
-  .feature{flex-direction:row;align-items:center;gap:48px}
+  .feature{flex-direction:row;align-items:center;gap:44px;padding:34px 40px}
   .feature .text{flex:1}
   .feature:nth-of-type(even){flex-direction:row-reverse}
-  .phones{flex:none}
-  .phone{width:230px}
+  .phones{flex:none;padding:26px 22px}
+  .phone{width:220px}
 }
 
+/* call to action band */
+.band{margin:40px 0 0;background:var(--primary);color:#F7F1E3;text-align:center;padding:36px 20px;border-top:3px solid var(--gold)}
+.band h2{margin:0 0 6px;font-size:clamp(26px,4vw,34px);font-weight:400;color:#fff}
+.band p{margin:0 0 18px;color:#CFE3DA}
+.band .btn{padding:13px 30px;font-size:19px}
+
 /* pricing */
-#price{padding:56px 0 40px;border-top:1px solid var(--border)}
-#price h2{text-align:center;font-size:32px;color:var(--primary-strong);margin:0 0 24px}
-.card{align-self:start}
+#price{padding:52px 20px 30px;scroll-margin-top:10px}
+#price h2{text-align:center;font-size:34px;color:var(--primary);margin:0 0 24px;font-weight:400}
+#price .sub{text-align:center;color:var(--muted);margin:-14px 0 24px}
 .cards{display:grid;gap:18px}
 @media (min-width:760px){.cards{grid-template-columns:1fr 1fr}}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:26px}
+.card{align-self:start;background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:26px}
 .card.pro{border:2px solid var(--gold);background:#FFFCF4}
-.card h3{margin:0;font-size:24px}
+.card h3{margin:0;font-size:24px;font-weight:400}
 .card.pro h3{color:var(--gold-text)}
-.price{font-size:40px;font-weight:700;color:var(--primary-strong);line-height:1.3;margin:8px 0 0}
-.price small{font-size:18px;color:var(--muted);font-weight:400}
+.price{font-size:40px;color:var(--primary);line-height:1.3;margin:8px 0 0}
+.price small{font-size:18px;color:var(--muted)}
 .was{color:var(--muted);font-size:17px}
-.was s{color:var(--muted)}
 .tag{display:inline-block;background:var(--gold);color:#fff;border-radius:999px;padding:2px 12px;font-size:14px;margin-left:6px;vertical-align:middle}
 .card ul{list-style:none;padding:0;margin:18px 0 0}
 .card li{padding:6px 0 6px 30px;position:relative;border-top:1px dashed var(--border)}
 .card li:first-child{border-top:0}
-.card li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--primary);font-weight:700}
+.card li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--primary)}
 .card.pro li::before{color:var(--gold)}
-.note{margin:22px auto 0;max-width:760px;text-align:center;background:var(--surface-alt);border-radius:16px;padding:14px 18px;color:var(--muted)}
-.note b{color:var(--text)}
-.tagline{color:var(--gold-text);margin:10px 0 0;font-size:17px}
-.offer{display:inline-block;margin-top:14px;background:var(--gold-soft);color:var(--gold-text);border:1px solid #EBDDB5;border-radius:999px;padding:6px 18px;text-decoration:none;font-weight:700}
-.plan.buy{background:var(--surface-alt);border-style:dashed}
-.plan.buy b{color:var(--text)}
-#price .sub{text-align:center;color:var(--muted);margin:-14px 0 24px}
 .for{margin:4px 0 0;color:var(--muted)}
 .table-wrap{margin:26px 0 0;overflow-x:auto}
 table{width:100%;border-collapse:separate;border-spacing:0 8px}
-@media (max-width:560px){th,td{padding:10px 8px;font-size:15px;line-height:1.45}}
-th{background:var(--primary-strong);color:#fff;font-weight:400;text-align:left;padding:12px 16px}
+th{background:var(--primary);color:#fff;font-weight:400;text-align:left;padding:12px 16px}
 th:first-child{border-radius:14px 0 0 14px}th:last-child{border-radius:0 14px 14px 0}
 td{background:var(--surface);padding:12px 16px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
 td:first-child{border-left:1px solid var(--border);border-radius:14px 0 0 14px}
 td:last-child{border-right:1px solid var(--border);border-radius:0 14px 14px 0}
-td.now{color:var(--primary);font-weight:700}
+td.now{color:var(--primary)}
 tr.life td{background:#FFFCF4;border-color:#EBDDB5}
+@media (max-width:560px){th,td{padding:10px 8px;font-size:15px;line-height:1.45}}
 .star{color:var(--gold)}
 .fine{color:var(--muted);font-size:15px;margin:6px 0 0}
-.calm{margin:22px 0 0;background:var(--primary-soft);border-radius:16px;padding:16px 20px;color:var(--primary-strong)}
-.thanks{margin:14px 0 0;background:var(--primary-strong);color:#fff;border-radius:16px;padding:18px 22px}
-footer small{font-size:13px}
-footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
+.thanks{margin:18px 0 0;background:var(--primary);color:#fff;border-radius:18px;padding:18px 22px}
+.price-cta{text-align:center;margin:26px 0 0}
+.price-cta .btn{padding:14px 34px;font-size:20px}
 
-/* fixed scroll button */
-#scroll{position:fixed;right:18px;bottom:18px;z-index:9;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;
-  background:var(--primary);color:#fff;font:inherit;font-size:16px;padding:12px 20px;box-shadow:0 8px 22px rgba(6,53,42,.28);cursor:pointer}
-#scroll svg{width:18px;height:18px;transition:transform .2s}
+/* footer */
+footer{background:var(--primary-deep);color:#DFEEE7;margin-top:40px;padding:28px 20px 16px;font-size:15px;line-height:1.7}
+footer a{color:var(--gold-bright);text-decoration:none}
+footer .cols{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;max-width:1060px;margin:auto}
+footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;padding-top:12px;font-size:13px}
+
+/* bottom pre-book bar and scroll button */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--primary-deep);border-top:2px solid var(--gold);padding:10px 14px}
+.sticky .in{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:center;gap:16px}
+.sticky span{color:#F7F1E3;font-size:16px}
+.sticky .btn{padding:10px 26px}
+@media (max-width:560px){.sticky span{display:none}.sticky .btn{flex:1}}
+#scroll{position:fixed;right:16px;bottom:88px;z-index:21;display:flex;align-items:center;gap:6px;border:0;border-radius:999px;
+  background:var(--surface);color:var(--primary);font:inherit;font-size:15px;padding:9px 16px;box-shadow:0 0 0 1.5px var(--gold),0 8px 20px rgba(0,59,46,.18);cursor:pointer}
+#scroll svg{width:16px;height:16px;transition:transform .2s}
 #scroll.up svg{transform:rotate(180deg)}
-#scroll:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-
-.cta{display:block;text-align:center;background:#0b4f3a;color:#fff!important;text-decoration:none;font-weight:700;padding:16px;border-radius:14px;margin:22px auto;max-width:520px;font-size:18px}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:#073b2c;padding:10px 14px;z-index:50}
-.sticky a{display:block;text-align:center;background:#c9a227;color:#073b2c;text-decoration:none;font-weight:800;padding:14px;border-radius:12px}
-body{padding-bottom:76px}
-footer.compact{background:#073b2c;color:#dfeee7;margin-top:40px;padding:26px 20px 14px;font-size:13.5px;line-height:1.7}
-footer.compact a{color:#e8c766;text-decoration:none}
-footer.compact .cols{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;max-width:1000px;margin:auto}
-footer.compact .copy{text-align:center;border-top:1px solid #ffffff33;margin-top:16px;padding-top:10px}
-header{padding-top:34px}
-#scroll-text{display:none}
-.ribbon{overflow:hidden;background:linear-gradient(90deg,#0b3d2e,#14532d 50%,#0b3d2e);color:#f3d98b;padding:9px 0;border-bottom:2px solid #c9a227}
-.ribbon-track{display:flex;gap:48px;width:max-content;animation:ribbonMove 22s linear infinite;font-weight:600;letter-spacing:.02em;white-space:nowrap}
-@keyframes ribbonMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-/* premium editorial hero (scoped) */
-.hero{width:min(1480px,100%);margin:0 auto;padding:54px clamp(28px,5vw,76px) 64px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(270px,.82fr) minmax(0,1fr);gap:clamp(26px,3.3vw,52px);align-items:center;font-family:Kalpurush,"Hind Siliguri",sans-serif}
-.hero .left,.hero .right,.hero .device-wrap{min-width:0}
-.hero .brand{display:flex;align-items:center;gap:15px;color:#07543f;font-size:42px;font-weight:700;line-height:1.15;white-space:nowrap}
-.hero .brand .arabic{color:#bd9638;font-family:"Noto Naskh Arabic",AlQalam,serif;font-size:42px;line-height:1.2}
-.hero .academy{margin:25px 0 24px;color:#bd9638;font:700 13px/1.3 Arial,sans-serif;letter-spacing:2.5px}
-.hero .headline{margin:0 0 20px;color:#07543f;font-size:clamp(43px,4.1vw,62px);font-weight:700;line-height:1.17;max-width:540px}
-.hero .sub{max-width:440px;margin:0 0 30px;color:#68675f;font-size:23px;line-height:1.5}
-.hero .cta{display:inline-flex;min-height:58px;align-items:center;justify-content:center;padding:12px 27px;border:1.5px solid #bd9638;border-radius:3px;color:#78590d!important;background:transparent;font-size:23px;font-weight:700;line-height:1.2;margin:0;max-width:none}
-.hero .device-wrap{display:flex;align-items:center;justify-content:center}
-.hero .device{width:min(100%,345px);padding:8px;border:8px solid #102c24;border-radius:48px;background:#102c24;box-shadow:0 24px 48px rgba(23,50,39,.16)}
-.hero .device img{display:block;width:100%;height:auto;border-radius:32px;aspect-ratio:1080/2340;object-fit:cover}
-.hero .label{margin:0 0 13px;color:#07543f;font:700 15px/1.25 Arial,sans-serif;letter-spacing:2px}
-.hero .about{margin:0 0 32px;color:#68675f;font-size:22px;line-height:1.5}
-.hero .feature-list{border-top:1px solid #e5dfd1}
-.hero .feature{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border:0;border-bottom:1px solid #e5dfd1;font-size:18px;line-height:1.35}
-.hero .feature-name{min-width:0}
-.hero .tag{flex:none;padding:5px 13px 6px;border-radius:30px;font-size:16px;font-weight:700;white-space:nowrap;margin:0}
-.hero .tag.free{color:#07543f;background:#e5f2eb}
-.hero .tag.premium{color:#80600e;background:#f5edd8}
-.hero .tag.both{color:#07543f;background:linear-gradient(90deg,#e5f2eb 50%,#f5edd8 50%)}
-.hero .price{margin:23px 0 0;color:#bd9638;font-size:21px;font-weight:700;line-height:1.45}
-.mobile-cta{display:none}
-@media(max-width:980px){
-.hero{grid-template-columns:minmax(0,1fr) minmax(245px,.82fr);padding:42px 4% 56px;gap:30px}
-.hero .left{grid-column:1;grid-row:1}.hero .device-wrap{grid-column:2;grid-row:1/span 2}.hero .right{grid-column:1;grid-row:2}
-.hero .brand,.hero .brand .arabic{font-size:36px}.hero .headline{font-size:clamp(39px,5vw,50px)}.hero .sub{font-size:20px}
-.hero .about{font-size:19px;margin-bottom:22px}.hero .feature{font-size:16px}.hero .tag{font-size:14px}.hero .price{font-size:18px}
-}
-@media(max-width:640px){
-.hero{display:flex;flex-direction:column;align-items:stretch;gap:25px;padding:32px 22px 48px}
-.hero .left{text-align:center;order:1}
-.hero .brand{justify-content:center;font-size:35px}.hero .brand .arabic{font-size:35px}
-.hero .academy{margin:17px 0 19px;font-size:11px}
-.hero .headline{max-width:520px;margin:0 auto 14px;font-size:41px;line-height:1.2}
-.hero .sub{max-width:430px;margin:0 auto 21px;font-size:19px}
-.hero .cta{min-height:52px;padding:10px 23px;font-size:20px;width:100%}
-.hero .device-wrap{order:2}.hero .device{width:min(72vw,300px);border-width:7px;border-radius:40px;padding:7px}.hero .device img{border-radius:27px}
-.hero .right{order:3;padding:0 2px}.hero .label{font-size:13px;margin-bottom:10px}.hero .about{font-size:18px;margin-bottom:22px}
-.hero .feature{font-size:16px;padding:10px 0}.hero .tag{font-size:13px;padding:5px 10px}.hero .price{text-align:center;font-size:18px;margin-top:18px}
-}
+#scroll:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 </style>
 </head>
 <body>
-<div class="ribbon"><div class="ribbon-track"><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span></div></div>
 
-<main class="hero">
-  <section class="left">
-    <div class="brand bn"><span>মুবীন</span><span class="arabic" lang="ar">مُبِين</span></div>
-    <div class="academy">MUSKAN ARABIC ACADEMY</div>
-    <h1 class="headline bn">ফ্রি আর প্রিমিয়ামে কী পাবেন</h1>
-    <p class="sub bn">আরবি ও কোরআন শেখার সঙ্গী — আপনার প্রয়োজন অনুযায়ী।</p>
-    <a class="cta bn" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন — ৳১,৪৯৯</a>
-  </section>
-  <section class="device-wrap" aria-label="Mubeen app preview">
-    <div class="device"><img src="img/home_bn.jpg" alt="মুবীন অ্যাপের আসল স্ক্রিনশট"></div>
-  </section>
-  <section class="right">
-    <h2 class="label">ABOUT MUBEEN</h2>
-    <p class="about bn">আরবি ও কোরআন শেখার সঙ্গী — বিশ্বের সব বাঙালি মুসলমানের জন্য।</p>
-    <h2 class="label">WHAT YOU GET</h2>
-    <div class="feature-list bn">
-      <div class="feature"><span class="feature-name">নামাজ, কুরআন, কিবলা, তাসবীহ</span><span class="tag free">ফ্রি</span></div>
-      <div class="feature"><span class="feature-name">আরবি আলাপন ও গল্পে গল্পে আরবি</span><span class="tag premium">প্রিমিয়াম</span></div>
-      <div class="feature"><span class="feature-name">Reading Club ও ই-বুক</span><span class="tag premium">প্রিমিয়াম</span></div>
-      <div class="feature"><span class="feature-name">অভিধান ও পাঠ্যবই</span><span class="tag both">ফ্রি + প্রিমিয়াম</span></div>
-    </div>
-    <p class="price bn">বার্ষিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</p>
-  </section>
-</main>
-<div class="mobile-cta"><a class="bn" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন — ৳১,৪৯৯</a></div>
+<div class="strip"><b>প্রি-বুকিং চলছে</b> — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯ · <a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন →</a></div>
+
+<div class="wrap top">
+  <a class="logo" href="#" aria-label="মুবীন">
+    <span class="bn">মুবীন</span><span class="rule"></span><span class="ar" lang="ar">مُبِين</span>
+  </a>
+  <a class="btn main" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন</a>
+</div>
+
+<div class="banner">
+  <picture>
+    <source media="(max-width:700px)" srcset="img/cover-mobile.jpg">
+    <img src="img/cover-wide.jpg" srcset="img/cover-wide.jpg 1640w, img/cover-wide@2x.jpg 3280w" sizes="(max-width:1280px) 100vw, 1240px" width="1640" height="814" alt="মুবীন — কথোপকথন, আরবি গল্প, বাংলা-আরবি অভিধান, কোরআন, সাধারণ জ্ঞান। প্রি-বুক চলছে বিশেষ ছাড়ে।">
+  </picture>
+</div>
 
 <main class="wrap">
+  <section class="intro">
+    <h1>ফ্রি আর প্রিমিয়ামে কী পাবেন</h1>
+    <p class="lead">নিচের প্রতিটি অংশে অ্যাপের আসল স্ক্রিন। পাশে লেখা আছে ফ্রি প্ল্যানে কী আছে আর প্রিমিয়ামে কী যোগ হয়। মুবীন সবার জন্য উন্মুক্ত।</p>
+    <div class="actions">
+      <a class="btn main" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন — ৳১,৪৯৯</a>
+      <a class="btn line" href="#price">দাম দেখুন</a>
+    </div>
+    <div class="glance">
+      <h2>এক নজরে</h2>
+      <div class="list">
+      <a href="#f1"><span>হোম ও নামাজের সময়</span><span class="badge b-free">ফ্রি</span></a>
+      <a href="#f2"><span>কিবলা ও তাসবীহ</span><span class="badge b-free">ফ্রি</span></a>
+      <a href="#f3"><span>কুরআন</span><span class="badge b-free">ফ্রি</span></a>
+      <a href="#f4"><span>আরবি আলাপন</span><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></a>
+      <a href="#f5"><span>শব্দ শিখুন: ফ্ল্যাশকার্ড</span><span class="badge b-pro">প্রিমিয়াম</span></a>
+      <a href="#f6"><span>কুইজ ও প্রশ্নোত্তর</span><span class="badge b-pro">প্রিমিয়াম</span></a>
+      <a href="#f7"><span>লাইব্রেরি</span><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></a>
+      <a href="#f8"><span>বই পড়া</span><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></a>
+      <a href="#f9"><span>গল্পে আরবি</span><span class="badge b-pro">প্রিমিয়াম</span></a>
+      <a href="#f10"><span>অভিধান</span><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></a>
+      <a href="#f11"><span>পাঠ্যবই</span><span class="badge b-pro">প্রিমিয়াম</span></a>
+      <a href="#f12"><span>আমার শেখা ও পরিবার</span><span class="badge b-both">ফ্রি + প্রিমিয়াম</span></a>
+      </div>
+    </div>
+  </section>
 
-<a class="cta" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন — মাত্র ৳১,৪৯৯</a><section class="feature">
+<section class="feature" id="f1">
   <div class="text">
     <span class="badge b-free">ফ্রি</span>
     <h2>হোম ও নামাজের সময়</h2>
@@ -218,7 +217,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f2">
   <div class="text">
     <span class="badge b-free">ফ্রি</span>
     <h2>কিবলা ও তাসবীহ</h2>
@@ -234,7 +233,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f3">
   <div class="text">
     <span class="badge b-free">ফ্রি</span>
     <h2>কুরআন</h2>
@@ -250,7 +249,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f4">
   <div class="text">
     <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
     <h2>আরবি আলাপন</h2>
@@ -266,7 +265,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f5">
   <div class="text">
     <span class="badge b-pro">প্রিমিয়াম</span>
     <h2>শব্দ শিখুন: ফ্ল্যাশকার্ড</h2>
@@ -281,7 +280,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f6">
   <div class="text">
     <span class="badge b-pro">প্রিমিয়াম</span>
     <h2>কুইজ ও প্রশ্নোত্তর</h2>
@@ -297,7 +296,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f7">
   <div class="text">
     <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
     <h2>লাইব্রেরি</h2>
@@ -313,7 +312,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f8">
   <div class="text">
     <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
     <h2>বই পড়া</h2>
@@ -328,7 +327,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f9">
   <div class="text">
     <span class="badge b-pro">প্রিমিয়াম</span>
     <h2>গল্পে আরবি</h2>
@@ -344,7 +343,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f10">
   <div class="text">
     <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
     <h2>অভিধান</h2>
@@ -360,7 +359,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f11">
   <div class="text">
     <span class="badge b-pro">প্রিমিয়াম</span>
     <h2>পাঠ্যবই</h2>
@@ -375,7 +374,7 @@ header{padding-top:34px}
   </div>
 </section>
 
-<section class="feature">
+<section class="feature" id="f12">
   <div class="text">
     <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
     <h2>আমার শেখা ও পরিবার</h2>
@@ -390,9 +389,16 @@ header{padding-top:34px}
   </div>
 </section>
 
+
 </main>
 
-<a class="cta" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন — মাত্র ৳১,৪৯৯</a><section id="price" class="wrap">
+<section class="band">
+  <h2>লঞ্চের আগেই প্রিমিয়াম নিন অর্ধেক দামে</h2>
+  <p>প্রি-বুকে বাৎসরিক ৳১,৪৯৯ (রেগুলার ৳২,৯৯৯) · ফাউন্ডিং লাইফটাইম ৳৪,৯৯৯</p>
+  <a class="btn gold" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন</a>
+</section>
+
+<section id="price" class="wrap">
   <h2>মূল্য তালিকা</h2>
   <p class="sub">প্রি-বুক করলেই লঞ্চের আগের বিশেষ দাম — লঞ্চের পর রেগুলার দাম প্রযোজ্য।</p>
   <div class="cards">
@@ -447,10 +453,20 @@ header{padding-top:34px}
     </table>
   </div>
   <p class="fine">* ফাউন্ডিং লাইফটাইম একবার পেমেন্টেই আজীবন প্রিমিয়াম।</p>
-  <div class="thanks">প্রি-বুকের টাকা দিয়ে অ্যাপের উন্নয়ন, সার্ভার ও টিমের খরচ চলবে — আপনাদের সহযোগিতাই মুবীনকে বিশ্বের বাঙালি মুসলমানদের কাছে পৌঁছে দেবে, ইনশাআল্লাহ।</div>
+  <div class="thanks">প্রি-বুকের টাকা দিয়ে অ্যাপের উন্নয়ন, সার্ভার ও টিমের খরচ চলবে — আপনাদের সহযোগিতাই মুবীনকে সবার কাছে পৌঁছে দেবে, ইনশাআল্লাহ।</div>
+  <p class="price-cta"><a class="btn main" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন — মাত্র ৳১,৪৯৯</a></p>
 </section>
 
-<a class="cta" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন — মাত্র ৳১,৪৯৯</a><footer class="compact"><div class="cols"><div><b>مُبِين MUBEEN</b><br>আরবি ও কোরআন শেখার অ্যাপ।</div><div><a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন</a><br><a href="https://muskanarabic.com/">মুসকান এরাবিক একাডেমি</a></div><div>বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯<br>প্রবাসীদের জন্য ডলারেও।</div></div><div class="copy">© মুসকান এরাবিক একাডেমি</div></footer>
+<footer>
+  <div class="cols">
+    <div><b>মুবীন <span class="ar" lang="ar">مُبِين</span></b><br>কথোপকথন, আরবি গল্প, বাংলা-আরবি অভিধান, কোরআন আর সাধারণ জ্ঞান — সবার জন্য।</div>
+    <div><a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন</a><br><a href="https://muskanarabic.com/">মুসকান এরাবিক একাডেমি</a></div>
+    <div>বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯<br>প্রবাসীদের জন্য ডলারেও।<br>উত্তরা, ঢাকা, বাংলাদেশ</div>
+  </div>
+  <div class="copy">© মুসকান এরাবিক একাডেমি</div>
+</footer>
+
+<div class="sticky"><div class="in"><span>প্রি-বুকিং চলছে — বিশেষ ছাড়ে</span><a class="btn gold" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন ৳১,৪৯৯</a></div></div>
 
 <button id="scroll" type="button" aria-label="পরের অংশে যান">
   <span id="scroll-text">নিচে যান</span>
@@ -461,8 +477,8 @@ header{padding-top:34px}
 (() => {
   const btn = document.getElementById('scroll');
   const label = document.getElementById('scroll-text');
-  const stops = () => [...document.querySelectorAll('.feature, #price')];
-  const atEnd = () => window.innerHeight + window.scrollY >= document.body.scrollHeight - 40;
+  const stops = () => [...document.querySelectorAll('.feature, .band, #price')];
+  const atEnd = () => window.innerHeight + window.scrollY >= document.body.scrollHeight - 120;
   const update = () => {
     const end = atEnd();
     btn.classList.toggle('up', end);
@@ -478,5 +494,5 @@ header{padding-top:34px}
   update();
 })();
 </script>
-<div class="sticky"><a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন ৳১,৪৯৯</a></div></body>
+</body>
 </html>
