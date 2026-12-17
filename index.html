@@ -124,16 +124,29 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
 #prebook-bar a{background:#C9A227;color:#06352A;font-weight:700;text-decoration:none;border-radius:999px;padding:12px 28px;font-size:19px;white-space:nowrap}
 #prebook-bar a:hover{filter:brightness(1.08)}
 @media(max-width:560px){#prebook-bar .pb-txt{display:none}#prebook-bar a{flex:1;text-align:center}}
+
+/* marquee + hero banner */
+.marquee{background:var(--primary-strong);color:#F6EBD0;overflow:hidden;padding:8px 0;font-size:16px;font-weight:700}
+.marquee-track{display:flex;gap:48px;width:max-content;animation:mq 18s linear infinite;white-space:nowrap}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero{background:linear-gradient(160deg,#0E5E49,#06352A);border-radius:26px;padding:38px 20px 30px;color:#fff;box-shadow:0 16px 36px rgba(6,53,42,.22)}
+.hero .ar-big{font-family:AlQalam,serif;direction:rtl;font-size:clamp(64px,16vw,110px);line-height:1.15;color:#E9C766}
+.hero .en{font-family:Georgia,"Times New Roman",serif;font-size:clamp(26px,7vw,42px);letter-spacing:.42em;text-indent:.42em;font-weight:700}
+.hero .tagline{color:#D9EADF;margin:10px 0 0}
+header{padding:22px 0 24px}
 </style>
 </head>
 <body>
 
+<div class="marquee" aria-label="প্রি-বুকিং চলছে"><div class="marquee-track"><span>✦ প্রি-বুকিং চলছে ✦ বাৎসরিক ৳১,৪৯৯ ✦ লাইফটাইম ৳৪,৯৯৯ ✦ প্রবাসীদের জন্য ডলারেও</span><span>✦ প্রি-বুকিং চলছে ✦ বাৎসরিক ৳১,৪৯৯ ✦ লাইফটাইম ৳৪,৯৯৯ ✦ প্রবাসীদের জন্য ডলারেও</span></div></div>
 <header class="wrap">
-  <div class="brand"><span>মুবীন</span><span class="ar">مُبِين</span></div>
-  <p class="tagline">আরবি ও কোরআন শেখার সঙ্গী — বিশ্বের সব বাঙালি মুসলমানের জন্য</p>
+  <div class="hero">
+    <div class="ar-big">مُبِين</div>
+    <div class="en">MUBEEN</div>
+    <p class="tagline">আরবি ও কোরআন শেখার সঙ্গী — বিশ্বের সব বাঙালি মুসলমানের জন্য</p>
+  </div>
   <h1>ফ্রি আর প্রিমিয়ামে কী পাবেন</h1>
-  <p class="lead">নিচের প্রতিটি অংশে অ্যাপের আসল স্ক্রিন। পাশে লেখা আছে ফ্রি প্ল্যানে কী আছে আর প্রিমিয়ামে কী যোগ হয়।</p>
-  <a class="offer" href="#price">প্রি-বুকে বিশেষ ছাড় — দাম দেখুন</a>
+  <p class="lead">অ্যাপের আসল স্ক্রিনসহ সহজ তুলনা।</p>
   <a class="cta" href="https://dashboard.muskanarabic.com/prebook.php"><b>প্রি-বুক করুন — মাত্র ৳১,৪৯৯</b><span>বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯ · প্রবাসীদের জন্য ডলারেও</span></a>
   <ul class="legend">
     <li><span class="badge b-free">ফ্রি</span></li>
