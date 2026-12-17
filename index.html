@@ -134,16 +134,63 @@ footer{text-align:center;color:var(--muted);font-size:15px;padding:24px 0 110px}
 .hero .en{font-family:Georgia,"Times New Roman",serif;font-size:clamp(26px,7vw,42px);letter-spacing:.42em;text-indent:.42em;font-weight:700}
 .hero .tagline{color:#D9EADF;margin:10px 0 0}
 header{padding:22px 0 24px}
+
+/* header/footer reference style */
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 0 6px}
+.topbar .logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--primary-strong);font-size:20px}
+.topbar .logo .ar{color:var(--gold);font-size:26px}
+.topbar nav{display:flex;gap:22px;font-size:16px}
+.topbar nav a{color:var(--muted);text-decoration:none}
+.topbar nav a:hover{color:var(--primary)}
+@media(max-width:640px){.topbar nav{display:none}}
+.hero{background:linear-gradient(135deg,#fff,#F6EBD0);color:var(--text);text-align:left;display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:28px;align-items:center;padding:40px 36px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 35%,#E9C766,#B08A2E)}
+.hero::before{width:54px;height:54px;left:18px;top:64px;opacity:.9}
+.hero::after{width:72px;height:72px;right:24%;bottom:26px;opacity:.85}
+.hero .eyebrow{color:var(--muted);letter-spacing:.08em;font-size:15px}
+.hero .ar-big{font-size:clamp(56px,9vw,84px);color:var(--primary-strong);line-height:1.1}
+.hero .en{color:var(--gold);font-size:clamp(22px,4vw,32px)}
+.hero .tagline{color:var(--muted)}
+.hero .pill{display:inline-block;margin-top:18px;background:var(--gold);color:#06352A;font-weight:700;text-decoration:none;border-radius:999px;padding:12px 26px}
+.hero .shot{width:min(210px,60vw);margin:0 auto;border-radius:32px;background:#14201C;padding:8px;box-shadow:0 18px 38px rgba(6,53,42,.25);transform:rotate(-3deg)}
+.hero .shot img{display:block;width:100%;border-radius:25px;aspect-ratio:1080/2340;object-fit:cover}
+.hero .side h3{margin:0 0 8px;color:var(--primary-strong);font-size:19px;letter-spacing:.04em}
+.hero .side p{margin:0 0 16px;color:var(--muted);font-size:16px}
+.hero .side ul{list-style:none;margin:0 0 16px;padding:0;font-size:16px}
+.hero .side li{padding:3px 0 3px 20px;position:relative}
+.hero .side li::before{content:"●";position:absolute;left:0;color:var(--gold);font-size:10px;top:9px}
+.hero .side .ph{color:var(--gold-text);font-weight:700;font-size:20px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;text-align:center;padding:34px 22px}.hero .side{text-align:left;max-width:340px;margin:0 auto}.hero::after{right:12px}}
+footer{padding:0 0 96px;text-align:left}
+.foot{background:var(--primary-strong);color:#D9EADF;border-radius:26px 26px 0 0;padding:38px 36px 30px;margin-top:10px}
+.foot-top{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:24px}
+.foot-top h2{margin:0;color:#fff;font-size:clamp(28px,5vw,40px)}
+.foot-top h2 span{color:#E9C766}
+.foot-top a{background:#C9A227;color:#06352A;font-weight:700;text-decoration:none;border-radius:999px;padding:12px 28px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px;padding-top:28px;font-size:16px}
+.foot-grid h4{margin:0 0 12px;color:#fff;font-size:17px}
+.foot-grid a{color:#D9EADF;text-decoration:none;display:block;padding:3px 0}
+.foot-grid a:hover{color:#E9C766}
+.foot-grid p{margin:6px 0;color:#B9CFC2}
+.foot .brand2{color:#fff;font-size:22px;font-weight:700}
+.foot .brand2 .ar{color:#E9C766}
+.foot-bar{background:#C9A227;color:#06352A;border-radius:0 0 26px 26px;padding:14px 36px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:15px}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}.foot{padding:30px 22px}.foot-bar{padding:14px 22px}}
 </style>
 </head>
 <body>
 
 <div class="marquee" aria-label="প্রি-বুকিং চলছে"><div class="marquee-track"><span>✦ প্রি-বুকিং চলছে ✦ বাৎসরিক ৳১,৪৯৯ ✦ লাইফটাইম ৳৪,৯৯৯ ✦ প্রবাসীদের জন্য ডলারেও</span><span>✦ প্রি-বুকিং চলছে ✦ বাৎসরিক ৳১,৪৯৯ ✦ লাইফটাইম ৳৪,৯৯৯ ✦ প্রবাসীদের জন্য ডলারেও</span></div></div>
 <header class="wrap">
+  <div class="topbar"><div class="logo"><span class="ar">مُبِين</span> MUBEEN</div><nav><a href="#price">মূল্য</a><a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক</a><a href="https://muskanarabic.com/">মুসকান এরাবিক একাডেমি</a></nav></div>
   <div class="hero">
-    <div class="ar-big">مُبِين</div>
-    <div class="en">MUBEEN</div>
-    <p class="tagline">আরবি ও কোরআন শেখার সঙ্গী — বিশ্বের সব বাঙালি মুসলমানের জন্য</p>
+    <div><div class="eyebrow">বাংলাদেশের সেরা আরবি শেখার অ্যাপ</div><div class="ar-big">مُبِين</div><div class="en">MUBEEN</div>
+    <p class="tagline">আরবি ও কোরআন শেখার সঙ্গী — বিশ্বের সব বাঙালি মুসলমানের জন্য।</p>
+    <a class="pill" href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন ›</a></div>
+    <figure class="shot"><img src="img/home_bn.jpg" alt="মুবীন অ্যাপের হোম স্ক্রিন"></figure>
+    <div class="side"><h3>আমাদের সম্পর্কে</h3><p>মুসকান এরাবিক একাডেমির তৈরি আরবি ও কোরআন শেখার পূর্ণাঙ্গ অ্যাপ।</p>
+    <h3>প্রিমিয়ামে যা পাবেন</h3><ul><li>আরবি আলাপন ১০ খণ্ড</li><li>গল্পে গল্পে আরবি ১০ খণ্ড</li><li>Reading Club-এর ১০০ বই</li><li>২৮টি প্রিমিয়াম ইবুক</li></ul>
+    <div class="ph">৳১,৪৯৯ / বছর</div><p>লাইফটাইম ৳৪,৯৯৯ · প্রবাসীদের জন্য ডলারেও</p></div>
   </div>
   <h1>ফ্রি আর প্রিমিয়ামে কী পাবেন</h1>
   <p class="lead">অ্যাপের আসল স্ক্রিনসহ সহজ তুলনা।</p>
@@ -413,7 +460,15 @@ header{padding:22px 0 24px}
 <a class="cta" href="https://dashboard.muskanarabic.com/prebook.php"><b>প্রি-বুক করুন — মাত্র ৳১,৪৯৯</b><span>বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯ · প্রবাসীদের জন্য ডলারেও</span></a>
 </section>
 
-<footer class="wrap">মুসকান এরাবিক একাডেমি &nbsp;|&nbsp; উত্তরা, ঢাকা, বাংলাদেশ &nbsp;|&nbsp; muskanarabic.com<br><small>সব ছবি মুবীন অ্যাপের আসল স্ক্রিন।</small></footer>
+<footer class="wrap"><div class="foot">
+  <div class="foot-top"><h2>আজই <span>যুক্ত হোন</span> মুবীনে</h2><a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন</a></div>
+  <div class="foot-grid">
+    <div><div class="brand2"><span class="ar">مُبِين</span> MUBEEN</div><p>আরবি ও কোরআন শেখার সঙ্গী, বিশ্বের সব বাঙালি মুসলমানের জন্য।</p><p><small>সব ছবি মুবীন অ্যাপের আসল স্ক্রিন।</small></p></div>
+    <div><h4>লিংক</h4><a href="#price">মূল্য তালিকা</a><a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুকিং</a><a href="https://muskanarabic.com/">ওয়েবসাইট</a></div>
+    <div><h4>যোগাযোগ</h4><p>মুসকান এরাবিক একাডেমি</p><p>উত্তরা, ঢাকা, বাংলাদেশ</p><p>muskanarabic.com</p></div>
+    <div><h4>প্রি-বুক অফার</h4><p>বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</p><p>প্রবাসীদের জন্য ডলারেও পেমেন্ট করা যাবে।</p></div>
+  </div></div>
+  <div class="foot-bar"><span>© মুসকান এরাবিক একাডেমি</span><span>মুবীন — আরবি শেখার অ্যাপ</span></div></footer>
 
 <div id="prebook-bar"><span class="pb-txt">মুবীন প্রিমিয়াম প্রি-বুক <s>৳২,৯৯৯</s> ৳১,৪৯৯</span><a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন ৳১,৪৯৯</a></div>
 <button id="scroll" type="button" aria-label="পরের অংশে যান">
