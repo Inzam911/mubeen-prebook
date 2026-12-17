@@ -128,20 +128,47 @@ header{padding-top:34px}
 .ribbon-track{display:flex;gap:48px;width:max-content;animation:ribbonMove 22s linear infinite;font-weight:600;letter-spacing:.02em;white-space:nowrap}
 @keyframes ribbonMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
-/* premium editorial hero */
-.hero{max-width:1240px;margin:auto;padding:54px 28px 64px;display:grid;grid-template-columns:1.05fr .9fr .85fr;gap:48px;align-items:center}
-.hero .brand{font-size:26px}.eyebrow{letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;font-size:13px;margin:34px 0 12px}
-.hero h1{font-size:clamp(42px,4.6vw,68px);line-height:1.18;margin:0 0 18px;letter-spacing:-.01em}
-.hero .lead{margin:0;font-size:19px;line-height:1.75}
-.hero-cta{display:inline-block;margin-top:30px;background:var(--primary);color:#fff;text-decoration:none;font-weight:700;padding:15px 30px;border-radius:999px}
-.hero-phone{justify-self:center;width:min(300px,80vw);border-radius:42px;background:#14201C;padding:10px;box-shadow:0 30px 70px rgba(6,78,59,.22);transform:rotate(-1deg)}
-.hero-phone img{display:block;width:100%;border-radius:34px;aspect-ratio:1080/2340;object-fit:cover}
-.hero-side h3{font-size:13px;letter-spacing:.16em;margin:0 0 10px;color:var(--primary)}
-.hero-side p{color:var(--muted);font-size:15.5px;line-height:1.7;margin:0 0 22px}
-.hero-side ul{list-style:none;padding:0;margin:0 0 20px}
-.hero-side li{padding:8px 0;border-top:1px solid var(--border);font-size:15.5px;display:flex;justify-content:space-between;gap:10px}
-.hero-price{color:var(--gold);font-weight:800;font-size:20px}
-@media(max-width:900px){.hero{grid-template-columns:1fr;padding:36px 20px 48px;gap:28px;text-align:center}.hero .brand{justify-content:center}.hero h1{font-size:40px}.hero-phone{order:2;width:min(280px,78vw)}.hero-side{text-align:left}}
+/* premium editorial hero (scoped) */
+.hero{width:min(1480px,100%);margin:0 auto;padding:54px clamp(28px,5vw,76px) 64px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(270px,.82fr) minmax(0,1fr);gap:clamp(26px,3.3vw,52px);align-items:center;font-family:Kalpurush,"Hind Siliguri",sans-serif}
+.hero .left,.hero .right,.hero .device-wrap{min-width:0}
+.hero .brand{display:flex;align-items:center;gap:15px;color:#07543f;font-size:42px;font-weight:700;line-height:1.15;white-space:nowrap}
+.hero .brand .arabic{color:#bd9638;font-family:"Noto Naskh Arabic",AlQalam,serif;font-size:42px;line-height:1.2}
+.hero .academy{margin:25px 0 24px;color:#bd9638;font:700 13px/1.3 Arial,sans-serif;letter-spacing:2.5px}
+.hero .headline{margin:0 0 20px;color:#07543f;font-size:clamp(43px,4.1vw,62px);font-weight:700;line-height:1.17;max-width:540px}
+.hero .sub{max-width:440px;margin:0 0 30px;color:#68675f;font-size:23px;line-height:1.5}
+.hero .cta{display:inline-flex;min-height:58px;align-items:center;justify-content:center;padding:12px 27px;border:1.5px solid #bd9638;border-radius:3px;color:#78590d!important;background:transparent;font-size:23px;font-weight:700;line-height:1.2;margin:0;max-width:none}
+.hero .device-wrap{display:flex;align-items:center;justify-content:center}
+.hero .device{width:min(100%,345px);padding:8px;border:8px solid #102c24;border-radius:48px;background:#102c24;box-shadow:0 24px 48px rgba(23,50,39,.16)}
+.hero .device img{display:block;width:100%;height:auto;border-radius:32px;aspect-ratio:1080/2340;object-fit:cover}
+.hero .label{margin:0 0 13px;color:#07543f;font:700 15px/1.25 Arial,sans-serif;letter-spacing:2px}
+.hero .about{margin:0 0 32px;color:#68675f;font-size:22px;line-height:1.5}
+.hero .feature-list{border-top:1px solid #e5dfd1}
+.hero .feature{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border:0;border-bottom:1px solid #e5dfd1;font-size:18px;line-height:1.35}
+.hero .feature-name{min-width:0}
+.hero .tag{flex:none;padding:5px 13px 6px;border-radius:30px;font-size:16px;font-weight:700;white-space:nowrap;margin:0}
+.hero .tag.free{color:#07543f;background:#e5f2eb}
+.hero .tag.premium{color:#80600e;background:#f5edd8}
+.hero .tag.both{color:#07543f;background:linear-gradient(90deg,#e5f2eb 50%,#f5edd8 50%)}
+.hero .price{margin:23px 0 0;color:#bd9638;font-size:21px;font-weight:700;line-height:1.45}
+.mobile-cta{display:none}
+@media(max-width:980px){
+.hero{grid-template-columns:minmax(0,1fr) minmax(245px,.82fr);padding:42px 4% 56px;gap:30px}
+.hero .left{grid-column:1;grid-row:1}.hero .device-wrap{grid-column:2;grid-row:1/span 2}.hero .right{grid-column:1;grid-row:2}
+.hero .brand,.hero .brand .arabic{font-size:36px}.hero .headline{font-size:clamp(39px,5vw,50px)}.hero .sub{font-size:20px}
+.hero .about{font-size:19px;margin-bottom:22px}.hero .feature{font-size:16px}.hero .tag{font-size:14px}.hero .price{font-size:18px}
+}
+@media(max-width:640px){
+.hero{display:flex;flex-direction:column;align-items:stretch;gap:25px;padding:32px 22px 48px}
+.hero .left{text-align:center;order:1}
+.hero .brand{justify-content:center;font-size:35px}.hero .brand .arabic{font-size:35px}
+.hero .academy{margin:17px 0 19px;font-size:11px}
+.hero .headline{max-width:520px;margin:0 auto 14px;font-size:41px;line-height:1.2}
+.hero .sub{max-width:430px;margin:0 auto 21px;font-size:19px}
+.hero .cta{min-height:52px;padding:10px 23px;font-size:20px;width:100%}
+.hero .device-wrap{order:2}.hero .device{width:min(72vw,300px);border-width:7px;border-radius:40px;padding:7px}.hero .device img{border-radius:27px}
+.hero .right{order:3;padding:0 2px}.hero .label{font-size:13px;margin-bottom:10px}.hero .about{font-size:18px;margin-bottom:22px}
+.hero .feature{font-size:16px;padding:10px 0}.hero .tag{font-size:13px;padding:5px 10px}.hero .price{text-align:center;font-size:18px;margin-top:18px}
+}
 </style>
 </head>
 <body>
