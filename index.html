@@ -123,9 +123,13 @@ footer.compact .cols{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-
 footer.compact .copy{text-align:center;border-top:1px solid #ffffff33;margin-top:16px;padding-top:10px}
 header{padding-top:34px}
 #scroll-text{display:none}
+.ribbon{overflow:hidden;background:linear-gradient(90deg,#0b3d2e,#14532d 50%,#0b3d2e);color:#f3d98b;padding:9px 0;border-bottom:2px solid #c9a227}
+.ribbon-track{display:flex;gap:48px;width:max-content;animation:ribbonMove 22s linear infinite;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+@keyframes ribbonMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 </style>
 </head>
 <body>
+<div class="ribbon"><div class="ribbon-track"><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span><span>✦ প্রি-বুকিং চলছে — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span></div></div>
 
 <header class="wrap">
   <div class="brand"><span>মুবীন</span><span class="ar">مُبِين</span></div>
@@ -149,7 +153,7 @@ header{padding-top:34px}
     <p class="about">আপনার শহরের নামাজের সময়, হিজরি-বাংলা-ইংরেজি তারিখ, সাহরি-ইফতার আর প্রতিদিনের একটি আরবি শব্দ।</p>
     <div class="plans">
       <div class="plan free"><b>ফ্রি প্ল্যানে</b>নামাজের সময়সূচি ও আজান নোটিফিকেশন, হিজরি ক্যালেন্ডার ও ইসলামিক বিশেষ দিন, রমজানে সাহরি-ইফতারের সময়, নামাজ শিক্ষা (ধাপে ধাপে), প্রতিদিনের আরবি শব্দ।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>একই, কোনো পার্থক্য নেই।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>দুটো প্ল্যানেই আছে।</div>
     </div>
   </div>
   <div class="phones">
@@ -165,7 +169,7 @@ header{padding-top:34px}
     <p class="about">কম্পাসে কিবলার দিক, আর চাপ দিয়ে গোনার তাসবীহ: ৩৩, ৩৪ বা ১০০ বার।</p>
     <div class="plans">
       <div class="plan free"><b>ফ্রি প্ল্যানে</b>তাসবীহ ও কিবলা কম্পাস, সঙ্গে সকাল-সন্ধ্যার আজকার, মাসনুন দোয়া সংকলন আর আল্লাহর ৯৯ নাম (অর্থসহ)।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>একই, কোনো পার্থক্য নেই।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>দুটো প্ল্যানেই আছে।</div>
     </div>
   </div>
   <div class="phones">
@@ -181,7 +185,7 @@ header{padding-top:34px}
     <p class="about">সূরার তালিকা আর মুসহাফের মতো পাতা, হাফস লিপিতে।</p>
     <div class="plans">
       <div class="plan free"><b>ফ্রি প্ল্যানে</b>পুরো কুরআন তেলাওয়াত ফ্রি।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>একই, কোনো পার্থক্য নেই।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>দুটো প্ল্যানেই আছে।</div>
     </div>
   </div>
   <div class="phones">
@@ -244,7 +248,7 @@ header{padding-top:34px}
     <p class="about">বিষয় অনুযায়ী তাক, সূচিপত্র আর যেখানে থেমেছিলেন সেখান থেকে পড়া।</p>
     <div class="plans">
       <div class="plan free"><b>ফ্রি প্ল্যানে</b>৪টি বই: আরবি বর্ণমালা, দৈনন্দিন দোয়া, ছোট সূরার অর্থ, প্রাথমিক কথোপকথন।</div>
-      <div class="plan pro"><b>প্রিমিয়ামে</b>Reading Club-এর ১০০টি বই, আমাদের রচিত ২৮টি প্রিমিয়াম ইবুক, আর ভবিষ্যতের সব নতুন বই। বইগুলো শুধু অ্যাপের ভেতরে পড়া যাবে, PDF দেওয়া হবে না।</div>
+      <div class="plan pro"><b>প্রিমিয়ামে</b>Reading Club-এর ১০০টি বই, আমাদের রচিত ২৮টি প্রিমিয়াম ইবুক, আর ভবিষ্যতের সব নতুন বই।</div>
     </div>
   </div>
   <div class="phones">
@@ -386,11 +390,7 @@ header{padding-top:34px}
       </tbody>
     </table>
   </div>
-  <p class="fine">* ফাউন্ডিং লাইফটাইম শুধু প্রি-বুকের জন্য, সীমিত সংখ্যক — একবার পেমেন্টেই আজীবন প্রিমিয়াম। মাসিক প্ল্যান অ্যাপ লঞ্চের পর আসবে।</p>
-
-  <p class="note"><b>মনে রাখুন:</b> প্রিমিয়ামের সব বই শুধু অ্যাপের ভেতরে পড়া যাবে, PDF দেওয়া হবে না।</p>
-
-  <div class="calm">ফ্রি ব্যবহারকারীরা হতাশ হবেন না — দৈনন্দিন ইবাদত ও বেসিক শেখার সবকিছু ফ্রিতেই থাকছে। আর প্রিমিয়ামে পাবেন গভীর শেখার পুরো লাইব্রেরি ও সব অ্যাডভান্সড ফিচার।</div>
+  <p class="fine">* ফাউন্ডিং লাইফটাইম একবার পেমেন্টেই আজীবন প্রিমিয়াম।</p>
   <div class="thanks">প্রি-বুকের টাকা দিয়ে অ্যাপের উন্নয়ন, সার্ভার ও টিমের খরচ চলবে — আপনাদের সহযোগিতাই মুবীনকে বিশ্বের বাঙালি মুসলমানদের কাছে পৌঁছে দেবে, ইনশাআল্লাহ।</div>
 </section>
 
