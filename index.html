@@ -69,11 +69,18 @@ h1{font-size:clamp(30px,5vw,46px);line-height:1.3;margin:0 0 10px;color:var(--pr
 .glance th{font-weight:400;color:#fff;background:var(--primary);padding:10px 12px;text-align:center}
 .glance th:first-child{text-align:left}
 .glance th,.glance td{border-radius:0!important}.glance td{border-left:0!important;border-right:0!important;border-top:0}
-.glance td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:center;white-space:nowrap}
+.glance td{padding:9px 12px;vertical-align:middle;border-bottom:1px solid var(--border);text-align:center;white-space:nowrap}
 .glance td:first-child{text-align:left;white-space:normal}
 .glance tbody tr:nth-child(even) td{background:var(--cream)}
 .glance td a{color:var(--text);text-decoration:none}.glance td a:hover{color:var(--primary)}
-.glance .yes{color:var(--primary);display:inline-flex;align-items:center;gap:6px}.glance .part{color:var(--gold-text)}.glance .no{color:#b8bdbd}
+.glance .yes{color:var(--primary)}
+.glance table{table-layout:fixed}.glance th:nth-child(1){width:44%}.glance th:nth-child(2),.glance th:nth-child(3){width:28%}
+.glance .cell{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:24px;vertical-align:middle}
+.glance .cell b{font-weight:400;font-size:.8em;line-height:1.1}.glance .cell b:empty{display:none}
+.half{width:24px;height:24px;border-radius:50%;border:2px solid #c9a24a;background:linear-gradient(90deg,#c9a24a 50%,transparent 50%);box-sizing:border-box}
+.none{width:14px;height:2px;margin:11px 0;background:#c3c8c8;border-radius:1px}
+@media (max-width:600px){.glance th:nth-child(1){width:40%}.tick,.half{width:22px;height:22px}}
+.glance .part{color:var(--gold-text)}.glance .no{color:#b8bdbd}
 .tick{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--primary);color:#fff;font-style:normal;font-size:14px;line-height:1;box-shadow:0 1px 3px rgba(15,95,74,.25)}
 .tick::after{content:"✓";font-weight:700}
 .glance td:last-child .tick{background:linear-gradient(145deg,#e2b44e,#b8862b);box-shadow:0 1px 4px rgba(184,134,43,.4)}
@@ -214,18 +221,18 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
       <table>
         <thead><tr><th>ফিচার</th><th>ফ্রি</th><th>প্রিমিয়াম</th></tr></thead>
         <tbody>
-        <tr><td><a href="#f1">হোম ও নামাজের সময়</a></td><td><span class="yes"><i class="tick"></i></span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
-        <tr><td><a href="#f2">কিবলা ও তাসবীহ</a></td><td><span class="yes"><i class="tick"></i></span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
-        <tr><td><a href="#f3">কুরআন</a></td><td><span class="yes"><i class="tick"></i></span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
-        <tr><td><a href="#f4">আরবি আলাপন</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes"><i class="tick"></i>পুরোটা</span></td></tr>
-        <tr><td><a href="#f5">শব্দ শিখুন: ফ্ল্যাশকার্ড</a></td><td><span class="no">—</span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
-        <tr><td><a href="#f6">কুইজ ও প্রশ্নোত্তর</a></td><td><span class="no">—</span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
-        <tr><td><a href="#f7">লাইব্রেরি</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes"><i class="tick"></i>পুরোটা</span></td></tr>
-        <tr><td><a href="#f8">বই পড়া</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes"><i class="tick"></i>পুরোটা</span></td></tr>
-        <tr><td><a href="#f9">গল্পে আরবি</a></td><td><span class="no">—</span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
-        <tr><td><a href="#f10">অভিধান</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes"><i class="tick"></i>পুরোটা</span></td></tr>
-        <tr><td><a href="#f11">পাঠ্যবই</a></td><td><span class="no">—</span></td><td><span class="yes"><i class="tick"></i></span></td></tr>
-        <tr><td><a href="#f12">আমার শেখা ও পরিবার</a></td><td><span class="part">কিছু অংশ</span></td><td><span class="yes"><i class="tick"></i>পুরোটা</span></td></tr>
+        <tr><td><a href="#f1">হোম ও নামাজের সময়</a></td><td><span class="cell yes"><i class="tick"></i><b></b></span></td><td><span class="cell yes"><i class="tick"></i><b></b></span></td></tr>
+        <tr><td><a href="#f2">কিবলা ও তাসবীহ</a></td><td><span class="cell yes"><i class="tick"></i><b></b></span></td><td><span class="cell yes"><i class="tick"></i><b></b></span></td></tr>
+        <tr><td><a href="#f3">কুরআন</a></td><td><span class="cell yes"><i class="tick"></i><b></b></span></td><td><span class="cell yes"><i class="tick"></i><b></b></span></td></tr>
+        <tr><td><a href="#f4">আরবি আলাপন</a></td><td><span class="cell part"><i class="half"></i><b>কিছু অংশ</b></span></td><td><span class="cell yes"><i class="tick"></i><b>পুরোটা</b></span></td></tr>
+        <tr><td><a href="#f5">শব্দ শিখুন: ফ্ল্যাশকার্ড</a></td><td><span class="cell no"><i class="none"></i><b></b></span></td><td><span class="cell yes"><i class="tick"></i><b></b></span></td></tr>
+        <tr><td><a href="#f6">কুইজ ও প্রশ্নোত্তর</a></td><td><span class="cell no"><i class="none"></i><b></b></span></td><td><span class="cell yes"><i class="tick"></i><b></b></span></td></tr>
+        <tr><td><a href="#f7">লাইব্রেরি</a></td><td><span class="cell part"><i class="half"></i><b>কিছু অংশ</b></span></td><td><span class="cell yes"><i class="tick"></i><b>পুরোটা</b></span></td></tr>
+        <tr><td><a href="#f8">বই পড়া</a></td><td><span class="cell part"><i class="half"></i><b>কিছু অংশ</b></span></td><td><span class="cell yes"><i class="tick"></i><b>পুরোটা</b></span></td></tr>
+        <tr><td><a href="#f9">গল্পে আরবি</a></td><td><span class="cell no"><i class="none"></i><b></b></span></td><td><span class="cell yes"><i class="tick"></i><b></b></span></td></tr>
+        <tr><td><a href="#f10">অভিধান</a></td><td><span class="cell part"><i class="half"></i><b>কিছু অংশ</b></span></td><td><span class="cell yes"><i class="tick"></i><b>পুরোটা</b></span></td></tr>
+        <tr><td><a href="#f11">পাঠ্যবই</a></td><td><span class="cell no"><i class="none"></i><b></b></span></td><td><span class="cell yes"><i class="tick"></i><b></b></span></td></tr>
+        <tr><td><a href="#f12">আমার শেখা ও পরিবার</a></td><td><span class="cell part"><i class="half"></i><b>কিছু অংশ</b></span></td><td><span class="cell yes"><i class="tick"></i><b>পুরোটা</b></span></td></tr>
         </tbody>
       </table>
     </div>
