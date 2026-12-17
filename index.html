@@ -86,13 +86,32 @@ h1{font-size:clamp(30px,5vw,46px);line-height:1.3;margin:0 0 10px;color:var(--pr
 .phone{width:min(220px,40vw);flex:none;border-radius:32px;background:var(--primary-deep);padding:8px;box-shadow:0 0 0 1.5px rgba(176,138,46,.55),0 14px 30px rgba(0,59,46,.16)}
 .phone img{display:block;width:100%;border-radius:25px;aspect-ratio:1080/2340;object-fit:cover;background:var(--surface)}
 figure{margin:0}
-@media (max-width:600px){.wrap{padding:0 14px}.feature{padding:22px 16px;border-radius:22px}.phones{padding:16px 8px;gap:10px}.phone{width:min(220px,36vw);border-radius:26px;padding:6px}.phone img{border-radius:20px}.banner{padding:0 14px}}
-@media (min-width:860px){
-  .feature{flex-direction:row;align-items:center;gap:44px;padding:34px 40px}
-  .feature .text{flex:1}
-  .feature:nth-of-type(even){flex-direction:row-reverse}
-  .phones{flex:none;padding:26px 22px}
-  .phone{width:220px}
+@media (max-width:600px){
+  body{font-size:17px}
+  .wrap{padding:0 14px}
+  .strip{font-size:15px}.strip .prices{display:none}
+  .top .btn{padding:8px 16px;font-size:15px}
+  .logo .bn{font-size:25px}.logo .ar{font-size:27px}
+  .banner{padding:0 14px}.banner img{border-radius:20px}
+  .intro{padding-top:30px}
+  .actions{flex-direction:column;align-items:stretch;max-width:340px;margin-left:auto;margin-right:auto}
+  .glance{padding:6px 16px}
+  .feature{gap:18px;margin:18px 0;padding:22px 14px 14px;border-radius:22px}
+  .feature .text{padding:0 4px}
+  .feature h2{font-size:25px}
+  .phones{padding:16px 6px;gap:10px;border-radius:16px}
+  .phone{width:min(200px,39vw);border-radius:26px;padding:6px}.phone img{border-radius:20px}
+  .band{padding:30px 18px}
+  #price{padding:40px 14px 24px}
+  #scroll{padding:10px;bottom:84px;right:12px}#scroll-text{display:none}
+}
+@media (min-width:900px){
+  .feature{display:grid;grid-template-columns:minmax(0,1fr) 500px;align-items:center;gap:48px;padding:36px 44px}
+  .feature.flip{grid-template-columns:500px minmax(0,1fr)}
+  .feature.flip .phones{order:-1}
+  .phones{padding:28px 22px;min-height:510px;align-items:center}
+  .phone{width:216px}
+  .feature h2{font-size:30px}
 }
 
 /* call to action band */
@@ -158,7 +177,7 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
 </head>
 <body>
 
-<div class="strip"><b>প্রি-বুকিং চলছে</b> — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯ · <a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন →</a></div>
+<div class="strip"><b>প্রি-বুকিং চলছে</b><span class="prices"> — বাৎসরিক ৳১,৪৯৯ · লাইফটাইম ৳৪,৯৯৯</span> · <a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন →</a></div>
 
 <div class="wrap top">
   <a class="logo" href="#" aria-label="মুবীন">
@@ -217,7 +236,7 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
   </div>
 </section>
 
-<section class="feature" id="f2">
+<section class="feature flip" id="f2">
   <div class="text">
     <span class="badge b-free">ফ্রি</span>
     <h2>কিবলা ও তাসবীহ</h2>
@@ -249,7 +268,7 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
   </div>
 </section>
 
-<section class="feature" id="f4">
+<section class="feature flip" id="f4">
   <div class="text">
     <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
     <h2>আরবি আলাপন</h2>
@@ -280,7 +299,7 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
   </div>
 </section>
 
-<section class="feature" id="f6">
+<section class="feature flip" id="f6">
   <div class="text">
     <span class="badge b-pro">প্রিমিয়াম</span>
     <h2>কুইজ ও প্রশ্নোত্তর</h2>
@@ -312,7 +331,7 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
   </div>
 </section>
 
-<section class="feature" id="f8">
+<section class="feature flip" id="f8">
   <div class="text">
     <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
     <h2>বই পড়া</h2>
@@ -343,7 +362,7 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
   </div>
 </section>
 
-<section class="feature" id="f10">
+<section class="feature flip" id="f10">
   <div class="text">
     <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
     <h2>অভিধান</h2>
@@ -374,7 +393,7 @@ footer .copy{text-align:center;border-top:1px solid #ffffff2e;margin-top:18px;pa
   </div>
 </section>
 
-<section class="feature" id="f12">
+<section class="feature flip" id="f12">
   <div class="text">
     <span class="badge b-both">ফ্রি + প্রিমিয়াম</span>
     <h2>আমার শেখা ও পরিবার</h2>
