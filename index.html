@@ -218,6 +218,28 @@ footer .siteLink{display:inline-flex;align-items:center;min-height:38px}
 .shots img{display:block;max-width:100%;height:auto;width:auto;flex:0 1 auto;min-width:0}
 .feat{max-width:100%;box-sizing:border-box}
 @media (max-width:959px){.feat{grid-template-columns:minmax(0,1fr)}}
+
+/* ---- readability pass: calmer headings, justified running text on every width ---- */
+h1{font-size:clamp(1.65rem,1.15rem + 1.9vw,2.45rem);line-height:1.3;letter-spacing:0;text-align:left}
+h2.sec{font-size:clamp(1.4rem,1.05rem + 1.3vw,2rem);line-height:1.35;margin:4px 0 8px}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.25rem);line-height:1.4}
+.hero p.lead,.sub,.desc,.note,.feat p,.plan p,.soonCard p,.feat .txt p,.cmpNote,.hero .lead,p{text-align:justify;text-justify:inter-word;hyphens:manual}
+.kicker,.ticker,.stats div,.chips,.cellIn,.bigcta,.pill,.badge,.btn,.lbl,.tick{text-align:initial}
+.kicker,.bigcta,.note,p.sub,.chips,.ticker,.stats div{text-align:center}
+[lang=ar],.ar,.ar-inline,.arabic{text-align:justify;text-justify:inter-word;direction:rtl;unicode-bidi:isolate}
+.feat .txt{text-align:left}
+.feat .txt h3,.plan .t,.soonCard b{text-align:left}
+p{line-height:1.8}
+
+/* ---- pre-book countdown ---- */
+.pbCd{margin:22px 0 4px;padding:16px 18px;border-radius:18px;border:1px solid color-mix(in srgb,var(--blue) 35%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,var(--blue) 14%,transparent),color-mix(in srgb,#f5c542 10%,transparent)),var(--card);box-shadow:0 18px 40px -26px rgba(0,0,0,.5);max-width:520px;text-align:center}
+.pbCd .pbH{display:block;font-weight:700;font-size:.98rem;margin-bottom:12px;letter-spacing:.01em}
+.pbCd .pbT{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.pbCd .pbU{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px 8px;border-radius:14px;background:var(--stats1,rgba(255,255,255,.04));border:1px solid var(--line)}
+.pbCd b{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);line-height:1;font-variant-numeric:tabular-nums;background:linear-gradient(90deg,var(--blue2,#6ea8ff),#f5c542);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pbCd small{display:block;margin-top:6px;font-size:.78rem;color:var(--mut)}
+.pbCd .pbEnd{display:block;margin-top:10px;font-size:.82rem;color:var(--mut);line-height:1.6}
+@media (max-width:420px){.pbCd .pbT{gap:6px}.pbCd .pbU{padding:8px 2px 6px}}
 </style>
 </head>
 <body>
@@ -253,6 +275,7 @@ footer .siteLink{display:inline-flex;align-items:center;min-height:38px}
         <a class="btn" href="https://dashboard.muskanarabic.com/prebook.php" data-i18n="heroCta"></a>
         <a class="btn ghost" href="#price" data-i18n="heroPriceBtn"></a>
       </div>
+        <div class="pbCd" aria-live="off"><span class="pbH">প্রি-বুকিং শেষ হবে — ৩১ ডিসেম্বর ২০২৬, রাত ১২টায়</span><div class="pbT"><div class="pbU"><b data-cd="d">০০</b><small>দিন</small></div><div class="pbU"><b data-cd="h">০০</b><small>ঘণ্টা</small></div><div class="pbU"><b data-cd="m">০০</b><small>মিনিট</small></div><div class="pbU"><b data-cd="s">০০</b><small>সেকেন্ড</small></div></div><span class="pbEnd">১ জানুয়ারি ২০২৭ থেকে প্রি-বুকিং বন্ধ হবে।</span></div>
       <div class="pill"><span class="dot">?</span><span data-i18n="heroPill"></span></div>
     </div>
     <div class="herocard">
@@ -310,6 +333,7 @@ footer .siteLink{display:inline-flex;align-items:center;min-height:38px}
     <div class="kicker" data-i18n="priceKicker"></div>
     <h2 class="sec" data-i18n="priceH"></h2>
     <p class="sub" data-i18n="priceSub"></p>
+    <div class="pbCd" aria-live="off"><span class="pbH">প্রি-বুকিং শেষ হবে — ৩১ ডিসেম্বর ২০২৬, রাত ১২টায়</span><div class="pbT"><div class="pbU"><b data-cd="d">০০</b><small>দিন</small></div><div class="pbU"><b data-cd="h">০০</b><small>ঘণ্টা</small></div><div class="pbU"><b data-cd="m">০০</b><small>মিনিট</small></div><div class="pbU"><b data-cd="s">০০</b><small>সেকেন্ড</small></div></div><span class="pbEnd">১ জানুয়ারি ২০২৭ থেকে প্রি-বুকিং বন্ধ হবে।</span></div>
 
     <div class="prices">
       <div class="price">
@@ -539,6 +563,24 @@ document.getElementById('themeBtn').addEventListener('click',function(){
   this.setAttribute('aria-label',light?'Dark mode':'Day mode');
 });
 render();
+</script>
+
+<script>
+(function(){
+  var END = Date.UTC(2026, 11, 31, 18, 0, 0); /* 1 Jan 2027, 00:00 Bangladesh time */
+  function bn(n){ return String(n).replace(/[0-9]/g, function(d){ return '০১২৩৪৫৬৭৮৯'[d]; }); }
+  function pad(n){ return bn(n < 10 ? '0' + n : String(n)); }
+  function tick(){
+    var left = Math.max(0, END - Date.now()), t = Math.floor(left / 1000);
+    var d = Math.floor(t / 86400), h = Math.floor(t % 86400 / 3600), m = Math.floor(t % 3600 / 60), sec = t % 60;
+    document.querySelectorAll('[data-cd]').forEach(function(el){
+      var k = el.getAttribute('data-cd');
+      el.textContent = k === 'd' ? bn(d) : k === 'h' ? pad(h) : k === 'm' ? pad(m) : pad(sec);
+    });
+    if (!left) { document.querySelectorAll('.pbCd').forEach(function(b){ b.style.display = 'none'; }); clearInterval(timer); }
+  }
+  var timer = setInterval(tick, 1000); tick();
+})();
 </script>
 </body>
 </html>
