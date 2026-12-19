@@ -296,6 +296,29 @@ html body .floats.floats.floats{display:flex!important}
 .fab--scroll.is-hidden{opacity:0;visibility:hidden}
 .fab--scroll.is-up .fab__chev{transform:rotate(180deg)}
 .fab__chev{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+
+/* ---- price table: fixed columns, one-line amounts, same alignment on every width ---- */
+.tablecard table{table-layout:fixed;width:100%}
+.tablecard th:first-child,.tablecard td:first-child{width:40%;text-align:left;vertical-align:middle;line-height:1.5}
+.tablecard th.c,.tablecard td.c{width:30%;text-align:center;vertical-align:middle;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tablecard td.c small,.tablecard th.c small{display:block;font-size:.78em;font-weight:400;opacity:.8;margin-top:2px}
+.tablecard thead th{font-size:.95rem}
+@media (max-width:640px){
+  .tablecard th,.tablecard td{padding:12px 8px;font-size:.88rem}
+  .tablecard th.c,.tablecard td.c{font-size:.84rem;white-space:normal;word-break:keep-all}
+  .tablecard td.c{line-height:1.45}
+}
+
+/* ---- section backgrounds: soft glow and a faint Arabic letter, like the main site ---- */
+section,.nudge,.mq{position:relative;isolation:isolate}
+section.band,section#compare,section#features,section#price{overflow:hidden}
+section::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(60% 50% at 88% 8%,color-mix(in srgb,var(--blue) 14%,transparent),transparent 70%),radial-gradient(45% 45% at 6% 96%,color-mix(in srgb,#f5c542 9%,transparent),transparent 70%)}
+section::after{content:attr(data-letter);position:absolute;right:clamp(6px,3vw,36px);top:clamp(10px,3vw,34px);font-family:var(--f-ar,"Al Qalam","Noto Naskh Arabic",serif);font-size:clamp(120px,22vw,220px);line-height:1;color:var(--blue2,#6ea8ff);opacity:.07;z-index:-1;pointer-events:none;user-select:none}
+section[data-letter=""]::after{display:none}
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.hero::after{content:"ن";position:absolute;left:-20px;bottom:-60px;font-family:var(--f-ar,"Al Qalam",serif);font-size:clamp(200px,36vw,360px);line-height:1;color:var(--blue2,#6ea8ff);opacity:.06;z-index:-1;pointer-events:none}
+.kicker{display:inline-flex;align-items:center;gap:10px}
+.kicker::before,.kicker::after{content:"";width:22px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--blue),#f5c542)}
 </style>
 </head>
 <body>
@@ -360,9 +383,9 @@ html body .floats.floats.floats{display:flex!important}
   </div>
 </div>
 
-<div class="wrap"><div class="nudge"><h3>প্রিমিয়াম কেন নেবেন?</h3><ul><li>আরবি শেখা, কুরআন ও নামাজ — একটি অ্যাপে, একটি পেমেন্টে</li><li>বাৎসরিক ও লাইফটাইম দুই প্ল্যান, প্রি-বুকে বিশেষ দাম</li></ul><div class="row"><span>একবার পেমেন্টে লাইফটাইম প্রিমিয়াম — আর কোনো মাসিক খরচ নেই।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
+<div class="wrap"><div class="nudge"><h3>প্রিমিয়াম কেন নেবেন?</h3><ul><li>আরবি শেখা, কুরআন আর নামাজ, সবটাই একটা অ্যাপে</li><li>বাৎসরিক নাকি লাইফটাইম, নিজের সুবিধামতো বেছে নিন</li></ul><div class="row"><span>একবার টাকা দিলেই লাইফটাইম। মাসে মাসে কোনো বিল নেই।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
 <div class="mq" aria-label="মুবীনের ফিচার"><div class="mq__row" id="mqRow1"></div><div class="mq__row rev" id="mqRow2"></div></div>
-<section id="compare">
+<section id="compare" data-letter="ب">
   <div class="wrap">
     <div class="kicker" data-i18n="cmpKicker"></div>
     <h2 class="sec" data-i18n="cmpH"></h2>
@@ -376,7 +399,7 @@ html body .floats.floats.floats{display:flex!important}
   </div>
 </section>
 
-<section class="band" id="features">
+<section class="band" id="features" data-letter="ق">
   <div class="wrap">
     <div class="kicker" data-i18n="featKicker"></div>
     <h2 class="sec" data-i18n="featH"></h2>
@@ -386,9 +409,9 @@ html body .floats.floats.floats{display:flex!important}
   </div>
 </section>
 
-<div class="wrap"><div class="nudge"><h3>মুবীন প্রিমিয়ামে আপনি যা পাচ্ছেন</h3><ul><li>আরবি আলাপন — পূর্ণ ১০ খণ্ড, মোট ৪,০০০ প্রশ্নোত্তর</li><li>ফ্ল্যাশকার্ড ও SRS রিভিশন — ভুলে যাওয়া শব্দ নিজে ফিরে আসে</li><li>Reading Club-এর ১০০টি বই ও আমাদের রচিত ২৮টি ইবুক</li><li>কুইজ দিয়ে প্রতিটি পাঠ যাচাই, সঙ্গে ফলাফল</li></ul><div class="row"><span>একবার পেমেন্টে লাইফটাইম প্রিমিয়াম — আর কোনো মাসিক খরচ নেই।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
-<div class="wrap"><div class="nudge"><h3>কেন মুবীন আপনার দরকার</h3><ul><li>কুরআন বুঝে পড়ার আগ্রহ বাড়ায়, নামাজের অর্থে মনোযোগ আসে</li><li>আরবি বলা, পড়া ও বোঝার দক্ষতা ধাপে ধাপে তৈরি হয়</li><li>প্রতিদিনের নামাজের সময়, কিবলা ও তাসবীহ এক অ্যাপে</li><li>বাংলা অর্থসহ অভিধান, গল্প ও পাঠ্যবই সবসময় হাতের কাছে</li></ul><div class="row"><span>একবার পেমেন্টে লাইফটাইম প্রিমিয়াম — আর কোনো মাসিক খরচ নেই।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
-<section id="price">
+<div class="wrap"><div class="nudge"><h3>মুবীন প্রিমিয়ামে কী কী পাবেন</h3><ul><li>আরবি আলাপনের পূর্ণ ১০ খণ্ড, ৪,০০০ প্রশ্নোত্তরসহ</li><li>শব্দ মনে রাখতে ফ্ল্যাশকার্ড, আর ভুলে যাওয়ার আগেই সেই শব্দগুলো নিজে থেকে ফিরে আসে</li><li>Reading Club-এর ১০০টি বই আর আমাদের লেখা ২৮টি ইবুক</li><li>প্রতিটি পাঠের শেষে কুইজ, যাতে বোঝা হলো কিনা জানা যায়</li></ul><div class="row"><span>একবার টাকা দিলেই লাইফটাইম। মাসে মাসে কোনো বিল নেই।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
+<div class="wrap"><div class="nudge"><h3>অ্যাপটা কার জন্য</h3><ul><li>যারা কুরআন বুঝে পড়তে চান, নামাজে কী পড়ছেন তার অর্থ জানতে চান</li><li>যারা আরবি বলতে আর পড়তে শিখতে চান, সময় কম থাকলেও রোজ একটু একটু করে</li><li>যাদের রোজকার নামাজের সময়, কিবলা আর তাসবীহ একসাথে দরকার</li><li>বাংলা অর্থসহ অভিধান, গল্প আর পাঠ্যবই হাতের কাছে চাইলে</li></ul><div class="row"><span>একবার টাকা দিলেই লাইফটাইম। মাসে মাসে কোনো বিল নেই।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
+<section id="price" data-letter="ع">
   <div class="wrap">
     <div class="kicker" data-i18n="priceKicker"></div>
     <h2 class="sec" data-i18n="priceH"></h2>
@@ -448,7 +471,7 @@ bn:{
  brand1:'মুসকান এরাবিক',brand2:'একাডেমি',
  navHome:'হোম',navCompare:'এক নজরে',navFeat:'ফিচারসমূহ',navPrice:'মূল্য তালিকা',prebook:'প্রি-বুক করুন',
  heroH1:'মুবীন — আরবি শেখা, কুরআন ও নামাজ, এক অ্যাপে',
- heroLead:'আরবি শেখা, কুরআন তেলাওয়াত, নামাজের সময়, কিবলা, তাসবীহ, দোয়া, অভিধান আর গল্প — প্রতিদিনের ইসলামী ও ভাষার চর্চা একই জায়গায়। নিচে প্রতিটি অংশের আসল স্ক্রিন দেখুন।',
+ heroLead:'কুরআন পড়ার সঙ্গে আরবি শেখা, নামাজের সময়, কিবলা, দোয়া আর অভিধান। এই কাজগুলো রোজ লাগে, তাই একটা অ্যাপে রাখার জন্য মুবীন বানানো হয়েছে। নিচে প্রতিটি অংশের আসল স্ক্রিন দেখুন।',
  heroCta:'প্রি-বুক করুন — ৳১,৪৯৯',heroPriceBtn:'দাম দেখুন',
  heroPill:'কোন প্ল্যান আপনার জন্য? নিচের তুলনাটা দেখে নিন',
  heroCardK:'প্রি-বুক চলছে',heroCardH:'বিশেষ ছাড়ে প্রিমিয়াম',
@@ -656,5 +679,27 @@ render();
 })();
 </script>
 <div class="floats"><button type="button" class="fab fab--scroll" data-scroll-fab aria-label="সবার নিচে যান" title="সবার নিচে যান"><svg class="fab__ring" viewBox="0 0 36 36" aria-hidden="true"><circle class="fab__track" cx="18" cy="18" r="16.5"/><circle class="fab__prog" cx="18" cy="18" r="16.5" pathLength="100" data-scroll-prog/></svg><svg class="fab__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 10l4.5 4.5 4.5-4.5"/></svg></button><a class="fab fab--wa" data-wa href="https://wa.me/8801841032597" target="_blank" rel="noopener" aria-label="যেকোনো প্রয়োজনে হোয়াটসঅ্যাপে মেসেজ দিন"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1c0 1.2.9 2.4 1 2.6.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg><span class="fab__label"><small>যেকোনো প্রয়োজনে</small>হোয়াটসঅ্যাপ করুন</span></a></div>
-<script>(function(){var btn=document.querySelector('[data-scroll-fab]'),prog=document.querySelector('[data-scroll-prog]');function upd(){var max=document.documentElement.scrollHeight-innerHeight,y=scrollY,r=max>0?y/max:0;if(prog)prog.style.strokeDashoffset=String(100-r*100);if(btn){btn.classList.toggle('is-hidden',max<200);btn.classList.toggle('is-up',r>0.9);btn.setAttribute('aria-label',r>0.9?'উপরে যান':'সবার নিচে যান');}}btn&&btn.addEventListener('click',function(){var max=document.documentElement.scrollHeight-innerHeight;scrollTo({top:scrollY>max*0.9?0:max,behavior:'smooth'});});addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();})();</script></body>
+<script>(function(){var btn=document.querySelector('[data-scroll-fab]'),prog=document.querySelector('[data-scroll-prog]');function upd(){var max=document.documentElement.scrollHeight-innerHeight,y=scrollY,r=max>0?y/max:0;if(prog)prog.style.strokeDashoffset=String(100-r*100);if(btn){btn.classList.toggle('is-hidden',max<200);btn.classList.toggle('is-up',r>0.9);btn.setAttribute('aria-label',r>0.9?'উপরে যান':'সবার নিচে যান');}}btn&&btn.addEventListener('click',function(){var max=document.documentElement.scrollHeight-innerHeight;scrollTo({top:scrollY>max*0.9?0:max,behavior:'smooth'});});addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();})();</script>
+<script>
+/* English view is for readers abroad: show USD only, no Taka and no Bangladesh row */
+(function(){
+  var MAP = [['৳1,499','$24.99'],['৳2,999','$39.99'],['৳4,999','$79.99'],['৳0','$0'],['৳ 0','$0']];
+  function fix(){
+    if (document.documentElement.lang !== 'en') return;
+    document.querySelectorAll('tr').forEach(function(tr){ if (/Bangladesh/.test(tr.textContent)) tr.remove(); });
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), n, list = [];
+    while ((n = w.nextNode())) { if (/৳/.test(n.nodeValue)) list.push(n); }
+    list.forEach(function(t){
+      var v = t.nodeValue;
+      MAP.forEach(function(m){ v = v.split(m[0]).join(m[1]); });
+      v = v.replace(/৳/g, '$');
+      t.nodeValue = v;
+    });
+  }
+  var timer = null;
+  new MutationObserver(function(){ clearTimeout(timer); timer = setTimeout(fix, 60); }).observe(document.body, {childList:true, subtree:true, characterData:true});
+  fix();
+})();
+</script>
+</body>
 </html>
