@@ -336,9 +336,18 @@ section[data-letter=""]::after{display:none}
 /* ---- marquee chips with a small line icon ---- */
 .mq__row span{padding:8px 18px 8px 8px;gap:10px}
 .mq__row span::before{content:none!important;display:none!important}
-.mq__ic{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),#f5c542);box-shadow:0 4px 12px -4px rgba(0,0,0,.45)}
-.mq__ic svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-</style>
+.mq__ic{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--blue) 16%,transparent);border:1px solid color-mix(in srgb,var(--blue) 38%,transparent)}
+.mq__ic svg{width:15px;height:15px;fill:none;stroke:var(--blue2,#6ea8ff);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---- premium library highlight ---- */
+.libGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;max-width:1040px;margin:0 auto}
+.libCard{position:relative;padding:20px 20px 18px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(160deg,var(--card),color-mix(in srgb,var(--blue) 6%,var(--card)));text-align:left}
+.libCard .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--blue) 14%,transparent);border:1px solid color-mix(in srgb,var(--blue) 32%,transparent);margin-bottom:12px}
+.libCard .ic svg{width:18px;height:18px;fill:none;stroke:var(--blue2,#6ea8ff);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.libCard b{display:block;font-size:1.02rem;margin-bottom:6px}
+.libCard p{margin:0;font-size:.92rem;line-height:1.75;color:var(--mut);text-align:left}
+.libCard .n{position:absolute;right:16px;top:14px;font-size:.8rem;font-weight:700;color:#f5c542}
+.libCard .cnt{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;margin:0 0 12px;padding-bottom:12px;border-bottom:1px solid var(--line)}.libCard .cnt b{font-size:clamp(2.1rem,1.8rem + 1.4vw,2.9rem);line-height:1;font-weight:800;color:#f5c542;font-variant-numeric:tabular-nums}.libCard .cnt span{font-size:1rem;font-weight:600;color:var(--txt,inherit)}.ticker{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media (max-width:640px){.ticker{font-size:.8rem;padding:7px 10px}.tkHide{display:none}}.hero p.lead .hl{color:var(--blue2,#6ea8ff);font-weight:700}.hero p.lead .hl{background:linear-gradient(transparent 62%,color-mix(in srgb,#f5c542 30%,transparent) 62%);padding:0 2px}@media (max-width:640px){h1{font-size:clamp(1.3rem,1.1rem + 2vw,1.6rem)!important;line-height:1.35!important}}</style>
 </head>
 <body>
 
@@ -428,8 +437,9 @@ section[data-letter=""]::after{display:none}
   </div>
 </section>
 
-<div class="wrap"><div class="nudge"><h3>মুবীন প্রিমিয়ামে কী কী পাবেন</h3><ul><li>আরবি আলাপনের পূর্ণ ১০ খণ্ড, ৪,০০০ প্রশ্নোত্তরসহ</li><li>শব্দ মনে রাখতে ফ্ল্যাশকার্ড, আর ভুলে যাওয়ার আগেই সেই শব্দগুলো নিজে থেকে ফিরে আসে</li><li>Reading Club-এর ১০০টি বই আর আমাদের লেখা ২৮টি ইবুক</li><li>প্রতিটি পাঠের শেষে কুইজ, যাতে বোঝা হলো কিনা জানা যায়</li></ul><div class="row"><span>লাইফটাইম প্ল্যানে একবার পেমেন্টেই সব। বাৎসরিক প্ল্যানে বছর শেষে নবায়ন।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
+<div class="wrap"><div class="nudge"><h3>মুবীন প্রিমিয়ামে কী কী পাবেন</h3><ul><li>আরবি আলাপনের পূর্ণ ১০ খণ্ড, ৪,০০০ প্রশ্নোত্তরসহ</li><li>শব্দ মনে রাখতে ফ্ল্যাশকার্ড, আর ভুলে যাওয়ার আগেই সেই শব্দগুলো নিজে থেকে ফিরে আসে</li><li>আরবি সাহিত্যের ১০০টি গল্পের বই, সিরাতের ৩০টি বই, আর আমাদের লেখা ২৮টি ইবুক</li><li>প্রতিটি পাঠের শেষে কুইজ, যাতে বোঝা হলো কিনা জানা যায়</li></ul><div class="row"><span>লাইফটাইম প্ল্যানে একবার পেমেন্টেই সব। বাৎসরিক প্ল্যানে বছর শেষে নবায়ন।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
 <div class="wrap"><div class="nudge"><h3>অ্যাপটা কার জন্য</h3><ul><li>যারা কুরআন বুঝে পড়তে চান, নামাজে কী পড়ছেন তার অর্থ জানতে চান</li><li>যারা আরবি বলতে আর পড়তে শিখতে চান, সময় কম থাকলেও রোজ একটু একটু করে</li><li>যাদের রোজকার নামাজের সময়, কিবলা আর তাসবীহ একসাথে দরকার</li><li>বাংলা অর্থসহ অভিধান, গল্প আর পাঠ্যবই হাতের কাছে চাইলে</li></ul><div class="row"><span>লাইফটাইম প্ল্যানে একবার পেমেন্টেই সব। বাৎসরিক প্ল্যানে বছর শেষে নবায়ন।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
+<section class="band" id="library" data-letter="ك"><div class="wrap"><div class="kicker" id="libKicker">প্রিমিয়াম লাইব্রেরি</div><h2 class="sec" id="libH">এক জায়গায় আরবি পড়ার সব বই</h2><p class="sub" id="libSub">গল্প, সিরাত, উপন্যাস, কবিতা আর ব্যাকরণ। প্রতিটি বই পড়া যাবে হরকতসহ, আর হরকত ছাড়াও।</p><div class="libGrid" id="libGrid"></div></div></section>
 <section id="price" data-letter="ع">
   <div class="wrap">
     <div class="kicker" data-i18n="priceKicker"></div>
@@ -486,17 +496,17 @@ section[data-letter=""]::after{display:none}
 var T={
 bn:{
  title:'মুবীন — ফ্রি ও প্রিমিয়াম তুলনা | মুসকান এরাবিক একাডেমি',
- ticker:'প্রি-বুকিং চলছে — বাৎসরিক <b>৳১,৪৯৯</b> · লাইফটাইম <b>৳৪,৯৯৯</b> · <a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন →</a>',
+ ticker:'প্রি-বুকিং চলছে — বাৎসরিক <b>৳১,৪৯৯</b> · লাইফটাইম <b>৳৪,৯৯৯</b> <span class="tkHide">· <a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন →</a></span>',
  brand1:'মুসকান এরাবিক',brand2:'একাডেমি',
  navHome:'হোম',navCompare:'এক নজরে',navFeat:'ফিচারসমূহ',navPrice:'মূল্য তালিকা',prebook:'প্রি-বুক করুন',
  heroH1:'মুবীন — আরবি শেখা, কুরআন ও নামাজ, এক অ্যাপে',
- heroLead:'কুরআন পড়ার সঙ্গে আরবি শেখা, নামাজের সময়, কিবলা, দোয়া আর অভিধান। এই কাজগুলো রোজ লাগে, তাই একটা অ্যাপে রাখার জন্য মুবীন বানানো হয়েছে। নিচে প্রতিটি অংশের আসল স্ক্রিন দেখুন।',
+ heroLead:'<b class="hl">কুরআন</b> পড়ার সঙ্গে <b class="hl">আরবি শেখা</b>, <b class="hl">নামাজের সময়</b>, <b class="hl">কিবলা</b>, <b class="hl">দোয়া</b> আর <b class="hl">অভিধান</b>। এই কাজগুলো রোজ লাগে, তাই একটা অ্যাপে রাখার জন্য মুবীন বানানো হয়েছে। নিচে প্রতিটি অংশের আসল স্ক্রিন দেখুন।',
  heroCta:'প্রি-বুক করুন — ৳১,৪৯৯',heroPriceBtn:'দাম দেখুন',
  heroPill:'কোন প্ল্যান আপনার জন্য? নিচের তুলনাটা দেখে নিন',
  heroCardK:'প্রি-বুক চলছে',heroCardH:'বিশেষ ছাড়ে প্রিমিয়াম',
  heroCardP:'কথোপকথন, আরবি গল্প, বাংলা-আরবি অভিধান, কোরআন আর সাধারণ জ্ঞান — এক অ্যাপেই।',
  heroCardGo:'ফ্রি ও প্রিমিয়াম তুলনা দেখুন →',
- stat1n:'৪,০০০',stat1:'আরবি আলাপনের প্রশ্নোত্তর',stat2n:'১০০টি',stat2:'Reading Club-এর বই',
+ stat1n:'৪,০০০',stat1:'আরবি আলাপনের প্রশ্নোত্তর',stat2n:'১০০টি',stat2:'Arabic literature-এর বই',
  stat3n:'২৮টি',stat3:'প্রিমিয়াম ইবুক',stat4n:'ফ্রি',stat4:'কুরআন ও নামাজের সময়',
  chip1:'কুরআন সরাসরি বুঝতে পারবেন',chip2:'নামাজে অর্থ বুঝে মনোযোগ',chip3:'আরবি আলাপন',
  chip4:'গল্পে গল্পে আরবি',chip5:'বাংলা-আরবি অভিধান',chip6:'পরিবার প্ল্যান',
@@ -515,22 +525,22 @@ bn:{
  bottomTxt:'প্রি-বুকিং চলছে — <b>বিশেষ ছাড়ে</b>',bottomBtn:'প্রি-বুক করুন ৳১,৪৯৯',
  planFree:'ফ্রি প্ল্যানে',planPrem:'প্রিমিয়ামে',somePart:'কিছু অংশ',full:'পুরোটা',screenAlt:'অ্যাপের স্ক্রিন',
  freeList:['কোরআন তেলাওয়াত','নামাজের সময়সূচি ও আজান নোটিফিকেশন','তাসবীহ ও কিবলা কম্পাস','সকাল-সন্ধ্যার আজকার ও মাসনুন দোয়া','আল্লাহর ৯৯ নাম (অর্থসহ)','হিজরি ক্যালেন্ডার ও ইসলামিক বিশেষ দিন','রমজানে সাহরি-ইফতারের সময়','নামাজ শিক্ষা (ধাপে ধাপে)','আরবি থেকে বাংলা শব্দ, প্রতিদিনের আরবি শব্দ','৪টি বই: আরবি বর্ণমালা, দৈনন্দিন দোয়া, ছোট সূরার অর্থ, প্রাথমিক কথোপকথন'],
- premList:['আরবি আলাপন পূর্ণ ১০ খণ্ড, মোট ৪,০০০ প্রশ্নোত্তর','গল্পে গল্পে আরবি শেখা, পূর্ণ ১০ খণ্ড','Reading Club-এর ১০০টি বই','আমাদের রচিত ২৮টি প্রিমিয়াম ইবুক (অ্যাপে পড়া)','আলিয়া, কওমি ও স্কুল-কলেজের পাঠ্যবই ও বিষয়ভিত্তিক বই','নাহু-সরফ ব্যাকরণ পাঠ','বাংলা থেকে আরবি শব্দ, রেফারেন্সসহ বিস্তারিত','ফ্ল্যাশকার্ড ও SRS রিভিশন','হরকত অন/অফ, অডিও উচ্চারণ ও উদাহরণ বাক্য','বিজ্ঞাপনমুক্ত, বুকমার্ক ও ক্লাউড সিঙ্ক','অফলাইন পড়া ও ভবিষ্যতের সব নতুন বই','প্রিমিয়াম সাপোর্ট ও নতুন ফিচারে সবার আগে অ্যাক্সেস','পরিবার প্ল্যান (এক পারচেসে পরিবারের একাধিক সদস্য)'],
+ premList:['আরবি আলাপন পূর্ণ ১০ খণ্ড, মোট ৪,০০০ প্রশ্নোত্তর','গল্পে গল্পে আরবি শেখা, পূর্ণ ১০ খণ্ড','Arabic literature-এর ১০০টি বই','আমাদের রচিত ২৮টি প্রিমিয়াম ইবুক (অ্যাপে পড়া)','আলিয়া, কওমি ও স্কুল-কলেজের পাঠ্যবই ও বিষয়ভিত্তিক বই','নাহু-সরফ ব্যাকরণ পাঠ','বাংলা থেকে আরবি শব্দ, রেফারেন্সসহ বিস্তারিত','ফ্ল্যাশকার্ড ও SRS রিভিশন','হরকত অন/অফ, অডিও উচ্চারণ ও উদাহরণ বাক্য','বিজ্ঞাপনমুক্ত, বুকমার্ক ও ক্লাউড সিঙ্ক','অফলাইন পড়া ও ভবিষ্যতের সব নতুন বই','প্রিমিয়াম সাপোর্ট ও নতুন ফিচারে সবার আগে অ্যাক্সেস','পরিবার প্ল্যান (এক পারচেসে পরিবারের একাধিক সদস্য)'],
  priceRows:[['বাৎসরিক (বাংলাদেশ)','৳২,৯৯৯ / বছর','৳১,৪৯৯ / বছর'],['বাৎসরিক (প্রবাসী)','$39.99 / বছর','$24.99 / বছর'],['ফাউন্ডিং লাইফটাইম*','—','৳৪,৯৯৯ / $79.99']]
 },
 en:{
  title:'Mubeen — Free vs Premium | Muskan Arabic Academy',
- ticker:'Pre-booking is open — Yearly <b>৳1,499</b> · Lifetime <b>৳4,999</b> · <a href="https://dashboard.muskanarabic.com/prebook.php">Pre-book now →</a>',
+ ticker:'Pre-booking is open — Yearly <b>৳1,499</b> · Lifetime <b>৳4,999</b> <span class="tkHide">· <a href="https://dashboard.muskanarabic.com/prebook.php">Pre-book now →</a></span>',
  brand1:'Muskan Arabic',brand2:'Academy',
  navHome:'Home',navCompare:'At a Glance',navFeat:'Features',navPrice:'Pricing',prebook:'Pre-book',
  heroH1:'Mubeen — learn Arabic, the Quran and prayer in one app',
- heroLead:'Learn Arabic, recite the Quran, check prayer times, use the Qibla and tasbih, read duas, the dictionary and stories — everyday Islamic and language practice in one place. Each section below shows the real app screens.',
+ heroLead:'Read the <b class="hl">Quran</b>, learn <b class="hl">Arabic</b>, check <b class="hl">prayer times</b>, use the <b class="hl">Qibla</b> and <b class="hl">dua</b> collection, and look up words in the <b class="hl">dictionary</b>. Everyday Islamic and language practice in one app. Each section below shows the real app screens.',
  heroCta:'Pre-book — ৳1,499',heroPriceBtn:'See Prices',
  heroPill:'Which plan is for you? See the comparison below',
  heroCardK:'Pre-booking open',heroCardH:'Premium at a Special Discount',
  heroCardP:'Conversation, Arabic stories, a Bangla–Arabic dictionary, the Quran and general knowledge — all in one app.',
  heroCardGo:'See the Free vs Premium comparison →',
- stat1n:'4,000',stat1:'Arabic conversation Q&As',stat2n:'100',stat2:'Reading Club books',
+ stat1n:'4,000',stat1:'Arabic conversation Q&As',stat2n:'100',stat2:'Arabic literature books',
  stat3n:'28',stat3:'Premium ebooks',stat4n:'Free',stat4:'Quran & prayer times',
  chip1:'Understand the Quran directly',chip2:'Focus in prayer, knowing the meaning',chip3:'Arabic conversation',
  chip4:'Arabic through stories',chip5:'Bangla–Arabic dictionary',chip6:'Family plan',
@@ -548,7 +558,7 @@ en:{
  bottomTxt:'Pre-booking open — <b>special discount</b>',bottomBtn:'Pre-book ৳1,499',
  planFree:'In the Free plan',planPrem:'In Premium',somePart:'Partly',full:'In full',screenAlt:'app screen',
  freeList:['Quran recitation','Prayer times & adhan notifications','Tasbih & Qibla compass','Morning–evening adhkar & masnoon duas','The 99 Names of Allah (with meanings)','Hijri calendar & Islamic special days','Suhoor & iftar times in Ramadan','Learning Salah (step by step)','Arabic-to-Bangla words, a daily Arabic word','4 books: Arabic Alphabet, Daily Duas, Meanings of Short Surahs, Basic Conversation'],
- premList:['Arabic Conversation, all 10 volumes — 4,000 Q&As in total','Learning Arabic through stories, all 10 volumes','100 Reading Club books','28 premium ebooks written by us (read in the app)','Alia, Qawmi and school–college textbooks & subject books','Nahw–Sarf grammar lessons','Bangla-to-Arabic words, with references and details','Flashcards & SRS revision','Harakat on/off, audio pronunciation & example sentences','Ad-free, bookmarks & cloud sync','Offline reading & all future new books','Premium support & first access to new features','Family plan (one purchase, several family members)'],
+ premList:['Arabic Conversation, all 10 volumes — 4,000 Q&As in total','Learning Arabic through stories, all 10 volumes','100 Arabic literature books','28 premium ebooks written by us (read in the app)','Alia, Qawmi and school–college textbooks & subject books','Nahw–Sarf grammar lessons','Bangla-to-Arabic words, with references and details','Flashcards & SRS revision','Harakat on/off, audio pronunciation & example sentences','Ad-free, bookmarks & cloud sync','Offline reading & all future new books','Premium support & first access to new features','Family plan (one purchase, several family members)'],
  priceRows:[['Yearly (Bangladesh)','৳2,999 / year','৳1,499 / year'],['Yearly (Diaspora)','$39.99 / year','$24.99 / year'],['Founding Lifetime*','—','৳4,999 / $79.99']]
 }};
 
@@ -587,7 +597,7 @@ var F=[
   t:{bn:'লাইব্রেরি',en:'Library'},
   d:{bn:'বিষয় অনুযায়ী তাক, সূচিপত্র আর যেখানে থেমেছিলেন সেখান থেকে পড়া।',en:'Shelves by subject, tables of contents, and picking up right where you left off.'},
   free:{bn:'৪টি বই: আরবি বর্ণমালা, দৈনন্দিন দোয়া, ছোট সূরার অর্থ, প্রাথমিক কথোপকথন।',en:'4 books: Arabic Alphabet, Daily Duas, Meanings of Short Surahs, Basic Conversation.'},
-  prem:{bn:'Reading Club-এর ১০০টি বই, আমাদের রচিত ২৮টি প্রিমিয়াম ইবুক, আর ভবিষ্যতের সব নতুন বই।',en:'100 Reading Club books, 28 premium ebooks written by us, and every future new book.'}},
+  prem:{bn:'আরবি সাহিত্যের ১০০টি গল্পের বই (বাংলা অনুবাদসহ), সিরাতের ৩০টি বই, উপন্যাস, কবিতা, নাহু ও সরফ, আর ভবিষ্যতের নতুন বই।',en:'100 Arabic literature story books (with Bangla translation), 30 Seerah books, novels, poetry, Nahw and Sarf, and every future new book.'}},
  {b:'both',bt:{bn:'ফ্রি + প্রিমিয়াম',en:'Free + Premium'},img:['reader','book'],cmp:['h','y'],
   t:{bn:'বই পড়া',en:'Reading Books'},
   d:{bn:'আরবির নিচে বাংলা অর্থ, লেখার আকার আর পাতার রং নিজের মতো।',en:'Bangla meaning under the Arabic, with text size and page colour your way.'},
@@ -744,5 +754,44 @@ render();
   fix();
 })();
 </script>
-</body>
+
+<script>
+(function(){
+  var LIB = [
+    {ic:'book', n:['১০০','100'], u:['টি গল্পের বই','story books'], bn:['আরবি সাহিত্যের গল্পের বই','হরকতসহ ও হরকত ছাড়া, দুইভাবেই পড়া যাবে। প্রতিটি গল্পের বাংলা অনুবাদ আছে।'], en:['Arabic story books','Read with or without harakat. Every story comes with a Bangla translation.']},
+    {ic:'moon', n:['৩০','30'], u:['টি সিরাতের বই','Seerah books'], bn:['সিরাতের বই','নবীজির জীবন ও ইতিহাস নিয়ে ৩০টি বই, সহজ ভাষায়।'], en:['Seerah books','30 books on the life of the Prophet ﷺ, in simple language.']},
+    {ic:'feather', n:'', bn:['উপন্যাস','আরবি উপন্যাস, গল্পের ভাষায় আরবি শেখার জন্য।'], en:['Novels','Arabic novels, for learning the language through story.']},
+    {ic:'chat', n:'', bn:['কবিতা','আরবি কবিতা ও তার অর্থ, ছন্দ আর শব্দের সৌন্দর্য নিয়ে।'], en:['Poetry','Arabic poems with their meanings, rhythm and word beauty.']},
+    {ic:'list', n:'', bn:['নাহু','বাক্যের গঠন আর শব্দের অবস্থান, ধাপে ধাপে।'], en:['Nahw','Sentence structure and word position, step by step.']},
+    {ic:'cards', n:'', bn:['সরফ','শব্দের গঠন ও রূপ বদল, উদাহরণসহ।'], en:['Sarf','How words are formed and change, with examples.']},
+    {ic:'globe', n:'', bn:['আরবি সাহিত্যের সাইট ও সোর্স','বিশ্বাসযোগ্য আরবি সাহিত্য ও ভাষার অনলাইন সোর্সের তালিকা।'], en:['Arabic literature sites','A list of trusted online sources for Arabic language and literature.']}
+  ];
+  var ICON = {
+    book:'<path d="M4.5 5.5h6a2 2 0 0 1 2 2v11a2 2 0 0 0-2-2h-6z"/><path d="M19.5 5.5h-6a2 2 0 0 0-2 2v11a2 2 0 0 1 2-2h6z"/>',
+    moon:'<path d="M18.5 14.5A7 7 0 0 1 9.5 5.5a7 7 0 1 0 9 9z"/>',
+    feather:'<path d="M5 19c4 0 9-2 11-9l2-4-4 2c-4 2-6 7-9 11z"/><path d="M8 16l6-6"/>',
+    chat:'<path d="M5 6.5h14v9H10l-4 3v-3H5z"/>',
+    list:'<path d="M9 7h10M9 12h10M9 17h10"/><circle cx="5.5" cy="7" r=".8"/><circle cx="5.5" cy="12" r=".8"/><circle cx="5.5" cy="17" r=".8"/>',
+    cards:'<rect x="4.5" y="6" width="11" height="13" rx="2"/><path d="M9 4h8.5a2 2 0 0 1 2 2v9"/>',
+    globe:'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3 3.2 3 13.8 0 17M12 3.5c-3 3.2-3 13.8 0 17"/>'
+  };
+  function renderLib(){
+    var el = document.getElementById('libGrid'); if (!el) return;
+    var L = (typeof lang !== 'undefined' && lang === 'en') ? 1 : 0;
+    el.innerHTML = LIB.map(function(x){
+      var cnt = x.n ? '<div class="cnt"><b>'+(L?x.n[1]:x.n[0])+'</b><span>'+(L?x.u[1]:x.u[0])+'</span></div>' : '';
+      return '<div class="libCard">' + cnt +
+        '<span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">'+ICON[x.ic]+'</svg></span>' +
+        '<b>'+(L?x.en[0]:x.bn[0])+'</b><p>'+(L?x.en[1]:x.bn[1])+'</p></div>';
+    }).join('');
+    var k=document.getElementById('libKicker'), h=document.getElementById('libH'), sub=document.getElementById('libSub');
+    if (k) k.textContent = L ? 'Premium library' : 'প্রিমিয়াম লাইব্রেরি';
+    if (h) h.textContent = L ? 'All Arabic reading in one place' : 'এক জায়গায় আরবি পড়ার সব বই';
+    if (sub) sub.textContent = L ? 'Stories, Seerah, novels, poetry and grammar. Every book can be read with harakat, or without.' : 'গল্প, সিরাত, উপন্যাস, কবিতা আর ব্যাকরণ। প্রতিটি বই পড়া যাবে হরকতসহ, আর হরকত ছাড়াও।';
+  }
+  renderLib();
+  var langBtn = document.querySelectorAll('button');
+  document.addEventListener('click', function(){ setTimeout(renderLib, 30); }, true);
+})();
+</script></body>
 </html>
