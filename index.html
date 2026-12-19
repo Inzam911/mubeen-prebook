@@ -236,10 +236,66 @@ p{line-height:1.8}
 .pbCd .pbH{display:block;font-weight:700;font-size:.98rem;margin-bottom:12px;letter-spacing:.01em}
 .pbCd .pbT{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .pbCd .pbU{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px 8px;border-radius:14px;background:var(--stats1,rgba(255,255,255,.04));border:1px solid var(--line)}
-.pbCd b{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);line-height:1;font-variant-numeric:tabular-nums;background:linear-gradient(90deg,var(--blue2,#6ea8ff),#f5c542);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pbCd b{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);line-height:1;font-variant-numeric:tabular-nums;color:var(--c-text,var(--txt,#fff));font-weight:800}
 .pbCd small{display:block;margin-top:6px;font-size:.78rem;color:var(--mut)}
 .pbCd .pbEnd{display:block;margin-top:10px;font-size:.82rem;color:var(--mut);line-height:1.6}
 @media (max-width:420px){.pbCd .pbT{gap:6px}.pbCd .pbU{padding:8px 2px 6px}}
+.nudge{margin:26px auto;max-width:1040px;padding:22px 24px;border-radius:20px;border:1px solid color-mix(in srgb,#f5c542 40%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,#f5c542 10%,transparent),transparent 60%),var(--card);box-sizing:border-box}
+.nudge h3{margin:0 0 10px;font-size:clamp(1.1rem,1rem + .5vw,1.35rem);text-align:left}
+.nudge ul{margin:0 0 14px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 18px}
+.nudge li{position:relative;padding-left:24px;line-height:1.75;text-align:justify;text-justify:inter-word}
+.nudge li::before{content:"✓";position:absolute;left:0;top:0;color:#f5c542;font-weight:800}
+.nudge .row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.nudge .row span{font-size:.95rem;color:var(--mut);text-align:left}
+.nudge .btn{min-width:200px}
+@media (max-width:640px){.nudge{padding:18px 16px}.nudge .btn{width:100%}}
+.mq{position:relative;overflow:hidden;margin:26px 0 6px;padding:6px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.mq__row{display:flex;gap:12px;width:max-content;margin-bottom:12px;animation:mqFwd 46s linear infinite}
+.mq__row.rev{animation-name:mqRev}
+.mq:hover .mq__row{animation-play-state:paused}
+.mq__row span{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);white-space:nowrap;font-size:.95rem;color:var(--txt,inherit)}
+.mq__row span::before{content:"";width:7px;height:7px;border-radius:50%;background:linear-gradient(135deg,var(--blue),#f5c542);flex:none}
+@keyframes mqFwd{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes mqRev{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.mq__row{animation:none}}
+
+/* ---- floating WhatsApp + scroll buttons (same as muskanarabic.com) ---- */
+.floats{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:40;display:flex;flex-direction:row;align-items:center;gap:4px;pointer-events:none}
+.fab{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;cursor:pointer;border:0;font:inherit;box-shadow:0 6px 18px rgb(4 8 20 / .28);transition:transform .2s,opacity .25s,visibility .25s}
+.fab:focus-visible{outline:3px solid #9DB8FF;outline-offset:3px}
+.fab svg{flex:none}
+.fab--scroll.is-hidden{opacity:0;visibility:hidden}
+.fab--wa{background:linear-gradient(135deg,#3B74FF,#2B4FD8);color:#fff;border-radius:999px;padding:3px 9px 3px 3px;min-height:26px;gap:5px;box-shadow:0 4px 14px rgb(43 99 240 / .35)}
+.fab--wa svg{width:20px;height:20px;fill:#fff;background:rgb(255 255 255 / .18);border-radius:50%;padding:3px}
+.fab__label{display:flex;flex-direction:column;font-size:9px;line-height:1.1;font-weight:700;white-space:nowrap;text-align:left}
+.fab__label small{font-size:7px;font-weight:400;opacity:.82;letter-spacing:.02em}
+.fab:hover{transform:translateY(-2px)}
+.floats{display:none}
+.fab{transition:none}
+.floats .fab--scroll{order:2}
+.fab--scroll{position:relative;width:34px;height:34px;border-radius:50%;padding:0;color:var(--c-text);background:color-mix(in srgb,var(--c-surface) 72%,transparent);-webkit-backdrop-filter:blur(10px) saturate(1.4);backdrop-filter:blur(10px) saturate(1.4);box-shadow:0 4px 14px rgb(4 8 20 / .18),inset 0 0 0 1px color-mix(in srgb,var(--c-text) 10%,transparent)}
+.fab--scroll:hover{transform:translateY(-1px)}
+.fab__ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.fab__ring circle{fill:none;stroke-width:1.6}
+.fab__track{stroke:color-mix(in srgb,var(--c-text) 8%,transparent)}
+.fab__prog{stroke:#4F7DFF;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset .15s linear}
+.fab__chev{position:relative;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.fab--scroll.is-up .fab__chev{transform:rotate(180deg)}
+.fab--scroll.is-hidden{opacity:0;visibility:hidden}
+.fab__chev,.fab__prog{transition:none}
+.floats{bottom:max(20px,env(safe-area-inset-bottom))}
+.floats{flex-direction:column;align-items:flex-end;gap:6px;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom))}
+.floats .fab--wa{order:1}
+.floats .fab--scroll{order:2}
+body.mk-checkout .floats{bottom:max(12px,env(safe-area-inset-bottom))}
+.floats{flex-direction:row!important;align-items:center!important;gap:4px!important;right:max(14px,env(safe-area-inset-right))!important;bottom:max(20px,env(safe-area-inset-bottom))!important}
+.floats .fab--wa,body .floats .fab--wa{display:inline-flex!important;visibility:visible!important;opacity:1!important}
+html body .floats.floats.floats{display:flex!important}
+.floats{display:flex!important;flex-direction:column;align-items:flex-end;gap:6px;position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));z-index:40;pointer-events:none}
+.floats .fab{pointer-events:auto}
+.fab--scroll.is-hidden{opacity:0;visibility:hidden}
+.fab--scroll.is-up .fab__chev{transform:rotate(180deg)}
+.fab__chev{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
 </style>
 </head>
 <body>
@@ -304,6 +360,8 @@ p{line-height:1.8}
   </div>
 </div>
 
+<div class="wrap"><div class="nudge"><h3>প্রিমিয়াম কেন নেবেন?</h3><ul><li>আরবি শেখা, কুরআন ও নামাজ — একটি অ্যাপে, একটি পেমেন্টে</li><li>বাৎসরিক ও লাইফটাইম দুই প্ল্যান, প্রি-বুকে বিশেষ দাম</li></ul><div class="row"><span>একবার পেমেন্টে লাইফটাইম প্রিমিয়াম — আর কোনো মাসিক খরচ নেই।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
+<div class="mq" aria-label="মুবীনের ফিচার"><div class="mq__row" id="mqRow1"></div><div class="mq__row rev" id="mqRow2"></div></div>
 <section id="compare">
   <div class="wrap">
     <div class="kicker" data-i18n="cmpKicker"></div>
@@ -328,6 +386,8 @@ p{line-height:1.8}
   </div>
 </section>
 
+<div class="wrap"><div class="nudge"><h3>মুবীন প্রিমিয়ামে আপনি যা পাচ্ছেন</h3><ul><li>আরবি আলাপন — পূর্ণ ১০ খণ্ড, মোট ৪,০০০ প্রশ্নোত্তর</li><li>ফ্ল্যাশকার্ড ও SRS রিভিশন — ভুলে যাওয়া শব্দ নিজে ফিরে আসে</li><li>Reading Club-এর ১০০টি বই ও আমাদের রচিত ২৮টি ইবুক</li><li>কুইজ দিয়ে প্রতিটি পাঠ যাচাই, সঙ্গে ফলাফল</li></ul><div class="row"><span>একবার পেমেন্টে লাইফটাইম প্রিমিয়াম — আর কোনো মাসিক খরচ নেই।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
+<div class="wrap"><div class="nudge"><h3>কেন মুবীন আপনার দরকার</h3><ul><li>কুরআন বুঝে পড়ার আগ্রহ বাড়ায়, নামাজের অর্থে মনোযোগ আসে</li><li>আরবি বলা, পড়া ও বোঝার দক্ষতা ধাপে ধাপে তৈরি হয়</li><li>প্রতিদিনের নামাজের সময়, কিবলা ও তাসবীহ এক অ্যাপে</li><li>বাংলা অর্থসহ অভিধান, গল্প ও পাঠ্যবই সবসময় হাতের কাছে</li></ul><div class="row"><span>একবার পেমেন্টে লাইফটাইম প্রিমিয়াম — আর কোনো মাসিক খরচ নেই।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
 <section id="price">
   <div class="wrap">
     <div class="kicker" data-i18n="priceKicker"></div>
@@ -582,5 +642,19 @@ render();
   var timer = setInterval(tick, 1000); tick();
 })();
 </script>
-</body>
+
+<script>
+(function(){
+  var ITEMS = ['নামাজের সময়সূচি','কিবলা কম্পাস','তাসবীহ','পূর্ণ কুরআন তেলাওয়াত','আরবি আলাপন','ফ্ল্যাশকার্ড ও SRS','কুইজ ও প্রশ্নোত্তর','লাইব্রেরি','গল্পে আরবি','বাংলা-আরবি অভিধান','পাঠ্যবই','দৈনিক আরবি শব্দ','মাসনুন দোয়া','৯৯ নাম (অর্থসহ)','হিজরি ক্যালেন্ডার','আজান নোটিফিকেশন'];
+  function fill(id, arr){
+    var el = document.getElementById(id); if (!el) return;
+    var one = arr.map(function(t){ return '<span>' + t + '</span>'; }).join('');
+    el.innerHTML = one + one;
+  }
+  fill('mqRow1', ITEMS);
+  fill('mqRow2', ITEMS.slice().reverse());
+})();
+</script>
+<div class="floats"><button type="button" class="fab fab--scroll" data-scroll-fab aria-label="সবার নিচে যান" title="সবার নিচে যান"><svg class="fab__ring" viewBox="0 0 36 36" aria-hidden="true"><circle class="fab__track" cx="18" cy="18" r="16.5"/><circle class="fab__prog" cx="18" cy="18" r="16.5" pathLength="100" data-scroll-prog/></svg><svg class="fab__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 10l4.5 4.5 4.5-4.5"/></svg></button><a class="fab fab--wa" data-wa href="https://wa.me/8801841032597" target="_blank" rel="noopener" aria-label="যেকোনো প্রয়োজনে হোয়াটসঅ্যাপে মেসেজ দিন"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.3 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1c0 1.2.9 2.4 1 2.6.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg><span class="fab__label"><small>যেকোনো প্রয়োজনে</small>হোয়াটসঅ্যাপ করুন</span></a></div>
+<script>(function(){var btn=document.querySelector('[data-scroll-fab]'),prog=document.querySelector('[data-scroll-prog]');function upd(){var max=document.documentElement.scrollHeight-innerHeight,y=scrollY,r=max>0?y/max:0;if(prog)prog.style.strokeDashoffset=String(100-r*100);if(btn){btn.classList.toggle('is-hidden',max<200);btn.classList.toggle('is-up',r>0.9);btn.setAttribute('aria-label',r>0.9?'উপরে যান':'সবার নিচে যান');}}btn&&btn.addEventListener('click',function(){var max=document.documentElement.scrollHeight-innerHeight;scrollTo({top:scrollY>max*0.9?0:max,behavior:'smooth'});});addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();})();</script></body>
 </html>
