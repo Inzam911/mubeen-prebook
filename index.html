@@ -108,7 +108,10 @@ p.sub{text-align:center;color:var(--mut);max-width:44em;margin:0 auto 40px;font-
 table{width:100%;border-collapse:collapse}
 th,td{padding:13px 18px;text-align:left;border-top:1px solid var(--line);vertical-align:middle}
 thead th{background:var(--theadBg);border-top:0;font-size:1.02rem}
-th.c,td.c{text-align:center;width:150px}
+th.c,td.c{text-align:center;width:190px;white-space:nowrap;vertical-align:middle}
+th:first-child,td:first-child{text-align:left}
+.tablecard table{width:100%;border-collapse:collapse;table-layout:auto}
+.tablecard td:first-child{white-space:normal}
 tbody tr:nth-child(even){background:var(--zebra)}
 td .lbl{font-size:.8rem;color:var(--dim);display:block;line-height:1.3}
 .cellIn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
@@ -179,7 +182,7 @@ footer .siteLink{display:inline-flex;align-items:center;min-height:38px}
   .hero .wrap{grid-template-columns:1fr;padding-top:42px;gap:34px}
   .hero .cta .btn{flex:1.35 1 0;padding:11px 8px;font-size:.98rem;white-space:nowrap}
   .hero .cta .btn.ghost{flex:1 1 0}
-  .hero .pill{display:flex;width:100%;justify-content:center;text-align:center;border-radius:16px;padding:10px 14px}
+  .hero .pill{display:inline-flex;width:auto;justify-content:flex-start;text-align:left;border-radius:999px;padding:7px 16px 7px 8px}
   .stats{grid-template-columns:1fr 1fr}
   .stats div:nth-child(3){border-left:0}
   .stats div:nth-child(n+3){border-top:1px solid var(--line)}
@@ -191,8 +194,8 @@ footer .siteLink{display:inline-flex;align-items:center;min-height:38px}
   th,td{padding:12px}
   .shots{padding:18px 12px;gap:12px}
   .shots img{border-radius:20px}
-  footer .wrap{flex-direction:column;text-align:center;justify-content:center}
-  .bottombar .in{justify-content:space-between;gap:12px}
+  footer .wrap{flex-direction:column;align-items:center;text-align:center;justify-content:center}
+  .bottombar .in{justify-content:center;gap:12px;flex-wrap:wrap;text-align:center}
   .bottombar span{font-size:.92rem}
   .bottombar .btn{padding:10px 16px;font-size:.98rem;flex:none}
 }
@@ -203,6 +206,18 @@ footer .siteLink{display:inline-flex;align-items:center;min-height:38px}
   .brand .bn{font-size:.95rem;max-width:7.5em;line-height:1.25}
   .bottombar span{font-size:.86rem;line-height:1.35}
 }
+
+.soonH{font-size:clamp(1.2rem,1.05rem + .6vw,1.5rem);margin:34px 0 14px;text-align:center}
+.soonList{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.soonCard{border:1px dashed var(--line);border-radius:16px;padding:18px 20px;background:var(--card);text-align:left}
+.soonCard b{display:block;margin-bottom:6px}
+.soonCard p{margin:0;color:var(--mut);line-height:1.7;text-align:left}
+@media (max-width:640px){th.c,td.c{width:auto;white-space:normal;font-size:.92rem;padding:12px 10px}th,td{padding:12px 10px}}
+.feat>*{min-width:0}
+.shots{min-width:0;max-width:100%;overflow:hidden}
+.shots img{display:block;max-width:100%;height:auto;width:auto;flex:0 1 auto;min-width:0}
+.feat{max-width:100%;box-sizing:border-box}
+@media (max-width:959px){.feat{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -286,6 +301,7 @@ footer .siteLink{display:inline-flex;align-items:center;min-height:38px}
     <h2 class="sec" data-i18n="featH"></h2>
     <p class="sub" data-i18n="featSub"></p>
     <div id="featList"></div>
+    <div id="soonWrap" hidden><h3 class="soonH" data-i18n="soonH"></h3><div id="soonList" class="soonList"></div></div>
   </div>
 </section>
 
@@ -347,8 +363,8 @@ bn:{
  ticker:'প্রি-বুকিং চলছে — বাৎসরিক <b>৳১,৪৯৯</b> · লাইফটাইম <b>৳৪,৯৯৯</b> · <a href="https://dashboard.muskanarabic.com/prebook.php">প্রি-বুক করুন →</a>',
  brand1:'মুসকান এরাবিক',brand2:'একাডেমি',
  navHome:'হোম',navCompare:'এক নজরে',navFeat:'ফিচারসমূহ',navPrice:'মূল্য তালিকা',prebook:'প্রি-বুক করুন',
- heroH1:'মুবীন — ফ্রি আর<br>প্রিমিয়ামে কী পাবেন',
- heroLead:'নিচের প্রতিটি অংশে অ্যাপের আসল স্ক্রিন। পাশে লেখা আছে ফ্রি প্ল্যানে কী আছে আর প্রিমিয়ামে কী যোগ হয়। মুবীন সবার জন্য উন্মুক্ত।',
+ heroH1:'মুবীন — আরবি শেখা, কুরআন ও নামাজ, এক অ্যাপে',
+ heroLead:'আরবি শেখা, কুরআন তেলাওয়াত, নামাজের সময়, কিবলা, তাসবীহ, দোয়া, অভিধান আর গল্প — প্রতিদিনের ইসলামী ও ভাষার চর্চা একই জায়গায়। নিচে প্রতিটি অংশের আসল স্ক্রিন দেখুন।',
  heroCta:'প্রি-বুক করুন — ৳১,৪৯৯',heroPriceBtn:'দাম দেখুন',
  heroPill:'কোন প্ল্যান আপনার জন্য? নিচের তুলনাটা দেখে নিন',
  heroCardK:'প্রি-বুক চলছে',heroCardH:'বিশেষ ছাড়ে প্রিমিয়াম',
@@ -360,7 +376,8 @@ bn:{
  chip4:'গল্পে গল্পে আরবি',chip5:'বাংলা-আরবি অভিধান',chip6:'পরিবার প্ল্যান',
  cmpKicker:'তুলনা',cmpH:'এক নজরে',cmpSub:'কোন ফিচার ফ্রিতে পাবেন, আর কোনটা প্রিমিয়ামে — এক টেবিলেই সব।',
  thFeat:'ফিচার',thFree:'ফ্রি',thPrem:'প্রিমিয়াম',
- featKicker:'অ্যাপের ভেতরে',featH:'ফিচারসমূহ',featSub:'প্রতিটি অংশে অ্যাপের আসল স্ক্রিন, আর পাশে ফ্রি ও প্রিমিয়ামের বিবরণ।',
+ featKicker:'অ্যাপের ভেতরে',featH:'ফিচারসমূহ',
+ soonH:'শীঘ্রই আসছে',featSub:'প্রতিটি অংশে অ্যাপের আসল স্ক্রিন, আর পাশে ফ্রি ও প্রিমিয়ামের বিবরণ।',
  priceKicker:'প্রি-বুক অফার',priceH:'মূল্য তালিকা',priceSub:'প্রি-বুক করলেই লঞ্চের আগের বিশেষ দাম — লঞ্চের পর রেগুলার দাম প্রযোজ্য।',
  freeTag:'সবার জন্য উন্মুক্ত',freeH:'ফ্রি',freeAmt:'৳০ <small>| $0</small>',
  premTag:'ফ্রি প্ল্যানের সবকিছু, সঙ্গে:',premH:'প্রিমিয়াম প্রি-বুক',premAmt:'৳১,৪৯৯ <small>/ বছর</small>',
@@ -380,8 +397,8 @@ en:{
  ticker:'Pre-booking is open — Yearly <b>৳1,499</b> · Lifetime <b>৳4,999</b> · <a href="https://dashboard.muskanarabic.com/prebook.php">Pre-book now →</a>',
  brand1:'Muskan Arabic',brand2:'Academy',
  navHome:'Home',navCompare:'At a Glance',navFeat:'Features',navPrice:'Pricing',prebook:'Pre-book',
- heroH1:'Mubeen — What You Get<br>Free and in Premium',
- heroLead:'Every section below shows the real app screens, with what the Free plan includes and what Premium adds. Mubeen is open to everyone.',
+ heroH1:'Mubeen — learn Arabic, the Quran and prayer in one app',
+ heroLead:'Learn Arabic, recite the Quran, check prayer times, use the Qibla and tasbih, read duas, the dictionary and stories — everyday Islamic and language practice in one place. Each section below shows the real app screens.',
  heroCta:'Pre-book — ৳1,499',heroPriceBtn:'See Prices',
  heroPill:'Which plan is for you? See the comparison below',
  heroCardK:'Pre-booking open',heroCardH:'Premium at a Special Discount',
@@ -490,8 +507,11 @@ function render(){
       :cell(f.cmp[1],'p');
     return '<tr><td>'+f.t[lang]+'</td><td class="c">'+cell(f.cmp[0],'f')+'</td><td class="c">'+p+'</td></tr>';
   }).join('');
+  var SOON_LIST = [];
+  var sw = document.getElementById('soonWrap'), sl = document.getElementById('soonList');
+  if (sw && sl) { sw.hidden = !SOON_LIST.length; sl.innerHTML = SOON_LIST.map(function(x){ return '<div class="soonCard"><b>'+x.t[lang]+'</b><p>'+x.d[lang]+'</p></div>'; }).join(''); }
   document.getElementById('featList').innerHTML=F.map(function(f,i){
-    var imgs=f.img.map(function(n){return '<img src="assets/img/'+n+'.jpg" alt="'+f.t[lang]+' — '+t.screenAlt+'" loading="lazy">';}).join('');
+    var imgs=f.img.map(function(n){return '<img src="img/'+n+'.jpg" alt="'+f.t[lang]+' — '+t.screenAlt+'" loading="lazy">';}).join('');
     return '<article class="feat'+(i%2?' rev':'')+'" id="f'+(i+1)+'">'
       +'<div class="txt"><span class="badge '+f.b+'">'+f.bt[lang]+'</span><h3>'+f.t[lang]+'</h3><p class="desc">'+f.d[lang]+'</p>'
       +'<div class="plan free"><b class="t">'+t.planFree+'</b><p>'+f.free[lang]+'</p></div>'
