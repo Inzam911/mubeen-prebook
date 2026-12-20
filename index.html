@@ -99,7 +99,7 @@ header{position:sticky;top:0;z-index:50;background:var(--headerBg);backdrop-filt
 /* sections */
 section{padding:74px 0}
 .band{background:var(--bg2)}
-.kicker{color:var(--blue2);font-weight:700;font-size:.98rem;text-align:center}
+.kicker{display:none}
 h2.sec{font-size:clamp(1.9rem,4vw,2.7rem);text-align:center;line-height:1.3;margin:6px 0 10px}
 p.sub{text-align:center;color:var(--mut);max-width:44em;margin:0 auto 40px;font-size:1.05rem;text-wrap:balance}
 
@@ -317,8 +317,8 @@ section::after{content:attr(data-letter);position:absolute;right:clamp(6px,3vw,3
 section[data-letter=""]::after{display:none}
 .hero{position:relative;overflow:hidden;isolation:isolate}
 .hero::after{content:"ن";position:absolute;left:-20px;bottom:-60px;font-family:var(--f-ar,"Al Qalam",serif);font-size:clamp(200px,36vw,360px);line-height:1;color:var(--blue2,#6ea8ff);opacity:.06;z-index:-1;pointer-events:none}
-.kicker{display:inline-flex;align-items:center;gap:10px}
-.kicker::before,.kicker::after{content:"";width:22px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--blue),#f5c542)}
+.kicker{display:none}
+.kicker::before,
 
 /* ---- final alignment pass: one column lists, centred table headers that match their cells ---- */
 .nudge ul{grid-template-columns:1fr!important;gap:10px!important}
@@ -415,7 +415,6 @@ section[data-letter=""]::after{display:none}
 <div class="mq" aria-label="মুবীনের ফিচার"><div class="mq__row" id="mqRow1"></div><div class="mq__row rev" id="mqRow2"></div></div>
 <section id="compare" data-letter="ب">
   <div class="wrap">
-    <div class="kicker" data-i18n="cmpKicker"></div>
     <h2 class="sec" data-i18n="cmpH"></h2>
     <p class="sub" data-i18n="cmpSub"></p>
     <div class="tablecard">
@@ -429,7 +428,6 @@ section[data-letter=""]::after{display:none}
 
 <section class="band" id="features" data-letter="ق">
   <div class="wrap">
-    <div class="kicker" data-i18n="featKicker"></div>
     <h2 class="sec" data-i18n="featH"></h2>
     <p class="sub" data-i18n="featSub"></p>
     <div id="featList"></div>
@@ -439,10 +437,9 @@ section[data-letter=""]::after{display:none}
 
 <div class="wrap"><div class="nudge"><h3>মুবীন প্রিমিয়ামে কী কী পাবেন</h3><ul><li><b class="hl">আরবি আলাপনের</b> পূর্ণ ১০ খণ্ড, ৪,০০০ প্রশ্নোত্তরসহ</li><li><b class="hl">ফ্ল্যাশকার্ড</b> দিয়ে শব্দ মনে রাখুন, আর ভুলে যাওয়ার আগেই সেই শব্দগুলো নিজে থেকে ফিরে আসে</li><li><b class="hl">আরবি সাহিত্যের ১০০টি গল্পের বই</b>, <b class="hl">সিরাতের ৩০টি বই</b>, আর আমাদের লেখা ২৮টি ইবুক</li><li>প্রতিটি পাঠের শেষে <b class="hl">কুইজ</b>, যাতে বোঝা হলো কিনা জানা যায়</li></ul><div class="row"><span>লাইফটাইম প্ল্যানে একবার পেমেন্টেই সব। বাৎসরিক প্ল্যানে বছর শেষে নবায়ন।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
 <div class="wrap"><div class="nudge"><h3>অ্যাপটা কার জন্য</h3><ul><li>যারা কুরআন বুঝে পড়তে চান, নামাজে কী পড়ছেন তার অর্থ জানতে চান</li><li>যারা <b class="hl">আরবি বলতে</b> আর পড়তে শিখতে চান, সময় কম থাকলেও রোজ একটু একটু করে</li><li>যাদের রোজকার <b class="hl">নামাজের সময়</b>, <b class="hl">কিবলা</b> আর <b class="hl">তাসবীহ</b> একসাথে দরকার</li><li><b class="hl">বাংলা অর্থসহ অভিধান</b>, গল্প আর পাঠ্যবই হাতের কাছে চাইলে</li></ul><div class="row"><span>লাইফটাইম প্ল্যানে একবার পেমেন্টেই সব। বাৎসরিক প্ল্যানে বছর শেষে নবায়ন।</span><a class="btn btn--primary" href="#price">প্রিমিয়াম প্রি-বুক করুন →</a></div></div></div>
-<section class="band" id="library" data-letter="ك"><div class="wrap"><div class="kicker" id="libKicker">প্রিমিয়াম লাইব্রেরি</div><h2 class="sec" id="libH">এক জায়গায় আরবি পড়ার সব বই</h2><p class="sub" id="libSub">গল্প, সিরাত, উপন্যাস, কবিতা আর ব্যাকরণ। প্রতিটি বই পড়া যাবে হরকতসহ, আর হরকত ছাড়াও।</p><div class="libGrid" id="libGrid"></div></div></section>
+<section class="band" id="library" data-letter="ك"><div class="wrap"><h2 class="sec" id="libH">এক জায়গায় আরবি পড়ার সব বই</h2><p class="sub" id="libSub">গল্প, সিরাত, উপন্যাস, কবিতা আর ব্যাকরণ। প্রতিটি বই পড়া যাবে হরকতসহ, আর হরকত ছাড়াও।</p><div class="libGrid" id="libGrid"></div></div></section>
 <section id="price" data-letter="ع">
   <div class="wrap">
-    <div class="kicker" data-i18n="priceKicker"></div>
     <h2 class="sec" data-i18n="priceH"></h2>
     <p class="sub" data-i18n="priceSub"></p>
     <div class="pbCd" aria-live="off"><span class="pbH">প্রি-বুকিং শেষ হবে — ৩১ ডিসেম্বর ২০২৬, রাত ১২টায়</span><div class="pbT"><div class="pbU"><b data-cd="d">০০</b><small>দিন</small></div><div class="pbU"><b data-cd="h">০০</b><small>ঘণ্টা</small></div><div class="pbU"><b data-cd="m">০০</b><small>মিনিট</small></div><div class="pbU"><b data-cd="s">০০</b><small>সেকেন্ড</small></div></div><span class="pbEnd">১ জানুয়ারি ২০২৭ থেকে প্রি-বুকিং বন্ধ হবে।</span></div>
