@@ -6,7 +6,6 @@
 - Academy website: https://muskanarabic.com/
 - All courses: https://muskanarabic.com/courses/
 - Qur'an learning platform: https://quran.muskanarabic.com/
-- HIKAYORA (translation/editing tool): https://hikayora.muskanarabic.com/
 - Facebook: https://facebook.com/inzam911
 
 Pre-book pricing (Bangladesh): yearly ৳1,499, lifetime ৳4,999. Regular price ৳2,999. One purchase covers the family (multiple members).
