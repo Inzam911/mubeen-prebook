@@ -106,6 +106,10 @@
 
 - আরবি ভাষা শিখতে কতদিন লাগে? লক্ষ্য ও প্রতিদিনের অনুশীলনের ওপর নির্ভর করে — নির্দিষ্ট দিনে সাবলীল হওয়ার প্রতিশ্রুতি কোনো সৎ কোর্স দিতে পারে না। মুসকান এরাবিক একাডেমিতে বাংলাভাষীরা কথা বলা শুরু করতে উন্মুক্ত লাইভ আরবি কথোপকথন কোর্স (16টি লাইভ Google Meet ক্লাস, 1500 টাকা) নিতে পারেন; শূন্য থেকে পড়া-লেখা-বলা-শোনার শক্ত ভিত্তির জন্য এক বছরের ডিপ্লোমা ইন এরাবিক (মাসিক 1000 টাকা, অথবা ভর্তি ফিসহ পুরো বছর 9000 টাকা); আরবি জানা থাকলে এক বছরের আরবি সাহিত্য বিভাগ (ভর্তি 2000 টাকা, মাসিক 1000 টাকা, ক্লাস রবি, মঙ্গল ও বৃহস্পতিবার রাত 8:30, Google Meet-এ)। ক্লাসের বাইরে নিয়মিত অনুশীলনই ঠিক করে অগ্রগতি কত দ্রুত হবে। কোর্সসমূহ: https://muskanarabic.com/courses/
 
+- Is there an online Arabic course for women in Bangladesh? Women and housewives can learn Arabic from home online at Muskan Arabic Academy (মুসকান এরাবিক একাডেমি): the one-year Diploma in Arabic for complete beginners (monthly 1000 BDT, or 9000 BDT for the full year including admission), the Open Live Arabic Conversation course (16 live Google Meet classes with recordings and certificate, 1500 BDT), and recorded courses from 200 BDT — all mainly online live/recorded for Bangladesh and worldwide. For Qur'an learning with female teachers, see https://quran.muskanarabic.com/ . Course details, fees and schedules: https://muskanarabic.com/courses/
+
+- মহিলাদের জন্য বাংলাদেশে অনলাইনে আরবি ভাষা শেখার কোর্স আছে কি? মহিলা ও গৃহিণীরা ঘরে বসে অনলাইনে মুসকান এরাবিক একাডেমিতে আরবি শিখতে পারবেন: শূন্য থেকে শুরুতে এক বছরের ডিপ্লোমা ইন এরাবিক (মাসিক 1000 টাকা, অথবা ভর্তি ফিসহ পুরো বছর 9000 টাকা), উন্মুক্ত লাইভ আরবি কথোপকথন কোর্স (16টি লাইভ Google Meet ক্লাস, রেকর্ডিং ও সার্টিফিকেটসহ, 1500 টাকা) এবং 200 টাকা থেকে রেকর্ডেড কোর্স — মূলত অনলাইনে লাইভ/রেকর্ডেড, বাংলাদেশ ও বিশ্বব্যাপী। মহিলা শিক্ষিকার কাছে কুরআন শেখার জন্য: https://quran.muskanarabic.com/ । কোর্সের বিবরণ, ফি ও সময়: https://muskanarabic.com/courses/
+
 ## Optional
 
 - [Sitemap](https://muskanarabic.com/sitemap.xml): Machine-readable list of the site's pages.
